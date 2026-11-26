@@ -10,7 +10,10 @@ export function KnowledgeDetail() {
   if (!doc) {
     return (
       <div className="page narrow" data-page="knowledge">
-        <header className="page-head"><h1>没有这篇知识点</h1></header>
+        <header className="page-head">
+          <p className="eyebrow">404 · TOPIC</p>
+          <h1>没有这篇知识点</h1>
+        </header>
         <Link className="btn" to="/knowledge">返回知识点</Link>
       </div>
     );
@@ -19,7 +22,13 @@ export function KnowledgeDetail() {
   const nextDocs = knowledgeDocs.filter((item) => item.prerequisites.includes(doc.id));
   return (
     <div className="page narrow" data-page="knowledge">
-      <nav className="crumbs" aria-label="面包屑"><Link to="/knowledge">知识点</Link><span aria-hidden="true">/</span><span>{doc.category}</span></nav>
+      <nav className="crumbs" aria-label="面包屑">
+        <Link to="/knowledge">知识点</Link>
+        <span aria-hidden="true">/</span>
+        <span>{doc.category}</span>
+        <span aria-hidden="true">/</span>
+        <span className="page-no">{doc.id}</span>
+      </nav>
       <article className="article knowledge">
         <MathText>{doc.body}</MathText>
       </article>

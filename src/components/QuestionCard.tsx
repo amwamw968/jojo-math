@@ -19,7 +19,7 @@ export function QuestionCard({ question }: { question: Question }) {
       <span className="q-card-top">
         <TypePill type={question.type} />
         <Pips value={question.difficulty} />
-        <span className="page-no">第 {question.page} 页</span>
+        <span className="page-no">P.{question.page} · 第 {question.page} 页</span>
       </span>
       <MathText className="card-math" flow="stem">{question.stem}</MathText>
       {tags.length > 0 || topics.length > 0 ? (

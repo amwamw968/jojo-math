@@ -37,16 +37,17 @@ export function MistakesPrint() {
     <div className="print-page" data-app="jojo-math" data-page="print" data-print-kind={printKind}>
       <StorageBanner />
       <div className="print-toolbar no-print">
-        <Link to="/mistakes">返回错题集</Link>
+        <Link to="/mistakes" className="btn secondary tiny">← 返回错题集</Link>
         {printKind === "mistakes" ? (
           <label><input type="checkbox" checked={includeMastered} onChange={(event) => setIncludeMastered(event.target.checked)} /> 包含已掌握</label>
         ) : <span>{printKind === "due" ? "只印已经评过分、并且到了复习时间的题。" : "只印这次选定的题。"}</span>}
         <label><input type="checkbox" checked={includeAnswers} onChange={(event) => setIncludeAnswers(event.target.checked)} /> 末页附上答案</label>
-        <button type="button" className="btn" onClick={() => window.print()}>打印</button>
+        <button type="button" className="btn" style={{ marginLeft: "auto" }} onClick={() => window.print()}>打印</button>
       </div>
       <article className="print-sheet">
+        <p className="eyebrow">BAUHAUS WORKSHEET · MATHEMATIK IV</p>
         <h1>{title}</h1>
-        <p>姓名 ________　日期 {todayStamp()}　用时 ________　共 {list.length} 道</p>
+        <p style={{ fontWeight: 700 }}>姓名 ________　日期 {todayStamp()}　用时 ________　共 {list.length} 道</p>
         {list.length === 0 ? <p>没有要打印的题。</p> : list.map((question, index) => {
           const card = due.find((item) => item.questionId === question.id);
           return (

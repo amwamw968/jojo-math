@@ -43,6 +43,7 @@ export function Review() {
   return (
     <div className="page narrow" data-page="review">
       <header className="page-head">
+        <p className="eyebrow">MODUL 07 · FSRS SPACED REPETITION</p>
         <h1>间隔复习</h1>
         <p>
           看完答案后，自己选没记住、有点难、记住了或很熟。这四项对应 Again、Hard、Good、Easy，用来算下次什么时候再看。
@@ -74,8 +75,8 @@ export function Review() {
       </section>
 
       {question ? (
-        <article className="article">
-          <p className="page-no">{bookShort(question.book)} · {question.lesson} · {question.id}</p>
+        <article className="article" style={{ marginTop: "16px" }}>
+          <p className="page-no" style={{ marginTop: 0 }}>{bookShort(question.book)} · {question.lesson} · {question.id}</p>
           <section className="stem-block" aria-label="题干">
             <h2 className="sheet-label">题干</h2>
             <MathText flow="stem">{question.stem}</MathText>
@@ -91,13 +92,15 @@ export function Review() {
               <MathText flow="stem">{question.answer}</MathText>
               {question.solution ? (
                 <>
-                  <h3 className="sheet-label">解析</h3>
+                  <h3 className="sheet-label" style={{ marginTop: "12px" }}>解析</h3>
                   <MathText flow="stem">{question.solution}</MathText>
                 </>
               ) : null}
             </div>
           ) : null}
-          {question.jojo ? <p><StatusPill status={question.jojo.status} /></p> : <p className="muted">作业本上没有这道题的作答记录。</p>}
+          <div style={{ marginTop: "14px" }}>
+            {question.jojo ? <p><StatusPill status={question.jojo.status} /></p> : <p className="muted">作业本上没有这道题的作答记录。</p>}
+          </div>
           <p className="muted">先看答案，再评分。评分不会改上面的作业本状态。</p>
           <div className="choice-row" role="group" aria-label="复习评分">
             {RATINGS.map((rating) => (
@@ -112,10 +115,10 @@ export function Review() {
               </button>
             ))}
           </div>
-          {saved ? <button type="button" className="btn tiny secondary" onClick={() => { setSaved(false); setMessage(""); }}>再评一次</button> : null}
-          {message ? <p role="status">{message}</p> : null}
+          {saved ? <div style={{ marginTop: "10px" }}><button type="button" className="btn tiny secondary" onClick={() => { setSaved(false); setMessage(""); }}>再评一次</button></div> : null}
+          {message ? <p role="status" className="workbook" style={{ marginTop: "12px" }}>{message}</p> : null}
         </article>
-      ) : id ? <p>题库里没有这道题。</p> : null}
+      ) : id ? <EmptyNote>题库里没有这道题。</EmptyNote> : null}
 
       <section data-section="scheduled">
         <h2>已经排期、还没到期</h2>

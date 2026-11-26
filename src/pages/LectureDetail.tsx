@@ -1,6 +1,6 @@
 import { Link, useParams } from "react-router-dom";
 import { VariantDrill } from "../components/VariantDrill";
-import { useTitle } from "../components/Ui";
+import { EmptyNote, useTitle } from "../components/Ui";
 import { bookShort, knowledgeById } from "../data/catalog";
 import { isMistake } from "../lib/mistakes";
 import { questionsForLecture } from "../lib/lectures";
@@ -17,7 +17,10 @@ export function LectureDetail() {
   if (!lecture || !track) {
     return (
       <div className="page narrow" data-page="lecture">
-        <header className="page-head"><h1>没有这一讲</h1></header>
+        <header className="page-head">
+          <p className="eyebrow">404 · LECTURE</p>
+          <h1>没有这一讲</h1>
+        </header>
         <Link className="btn" to="/lectures">返回讲次</Link>
       </div>
     );
@@ -29,11 +32,14 @@ export function LectureDetail() {
     <div className="page" data-page="lecture">
       <nav className="crumbs" aria-label="面包屑"><Link to="/lectures">讲次</Link><span aria-hidden="true">/</span><span>{track.title}</span></nav>
       <header className="page-head">
-        <span className={lecture.status === "待补" ? "pill tone-amber" : "pill tone-green"}>{lecture.status}</span>
+        <div className="row-actions">
+          <span className={lecture.status === "待补" ? "pill tone-amber" : "pill tone-green"}>{lecture.status}</span>
+          {lecture.number ? <span className="page-no">LECTURE {String(lecture.number).padStart(2, "0")}</span> : null}
+        </div>
         <h1>{lectureLabel(lecture)}</h1>
-        <p>{lecture.note}</p>
+        {lecture.note ? <p>{lecture.note}</p> : null}
       </header>
-      {lecture.status === "待补" ? <p>这一讲的标题和题目都还没录入。</p> : (
+      {lecture.status === "待补" ? <EmptyNote>这一讲的标题和题目都还没录入。</EmptyNote> : (
         <>
           <div className="chips">
             {lecture.sources.map((source) => (
@@ -56,13 +62,13 @@ export function LectureDetail() {
                   const doc = knowledgeById.get(kp);
                   if (!doc || doc.prerequisites.length === 0) return null;
                   return (
-                    <li key={kp}>
-                      <Link to={`/knowledge/${kp}`}>{doc.title}</Link>
+                    <li key={kp} style={{ padding: "10px 12px" }}>
+                      <Link to={`/knowledge/${kp}`} style={{ display: "inline", padding: 0 }}>{doc.title}</Link>
                       <span>：先学 </span>
                       {doc.prerequisites.map((prereqId, index) => (
                         <span key={prereqId}>
                           {index > 0 ? "、" : ""}
-                          <Link to={`/knowledge/${prereqId}`}>{knowledgeById.get(prereqId)?.title ?? prereqId}</Link>
+                          <Link to={`/knowledge/${prereqId}`} style={{ display: "inline", padding: 0 }}>{knowledgeById.get(prereqId)?.title ?? prereqId}</Link>
                         </span>
                       ))}
                     </li>
@@ -92,10 +98,10 @@ export function LectureDetail() {
           </ul>
           <h2>举一反三</h2>
           {lecture.engines.length === 0 ? <p className="empty" role="status">这一讲还没有变式题。</p> : (
-            <>
+            <div className="panel">
               <p className="muted">下面的题是按这一讲的算法新算出来的，不是书上的原题。</p>
               <VariantDrill ids={[lecture.id]} count={4} />
-            </>
+            </div>
           )}
         </>
       )}

@@ -67,8 +67,9 @@ export function Questions() {
   return (
     <div className="page" data-page="questions">
       <header className="page-head">
+        <p className="eyebrow">MODUL 03 · ARCHIVE INDEX</p>
         <h1>题库</h1>
-        <p className="lede">共 <span aria-live="polite">{list.length}</span> 道。可以按书、章节、知识点、题型和难度找题。</p>
+        <p className="lede">共 <strong aria-live="polite">{list.length}</strong> 道。可以按书、章节、知识点、题型和难度检索。</p>
       </header>
       <div className="filters">
         <div className="filter-row">
@@ -110,44 +111,44 @@ export function Questions() {
           {extraOpen ? "收起筛选" : "更多筛选"}
         </button>
         <div id="more-filters" className={extraOpen ? "filter-extra open" : "filter-extra"}>
-        <div className="filter-grid">
-          <label>章节
-            <select value={filters.chapter} onChange={(event) => update({ chapter: event.target.value, lesson: "" })}>
-              <option value="">全部</option>
-              {chapters.map((chapter) => (
-                <option key={chapter.id} value={chapter.id}>{chapter.title}</option>
-              ))}
-            </select>
-          </label>
-          <label>活动
-            <select value={filters.lesson} onChange={(event) => update({ lesson: event.target.value })}>
-              <option value="">全部</option>
-              {lessons.map((lesson) => <option key={lesson} value={lesson}>{lesson}</option>)}
-            </select>
-          </label>
-          <label>知识点
-            <select value={filters.kp} onChange={(event) => update({ kp: event.target.value })}>
-              <option value="">全部</option>
-              {knowledgeDocs.map((doc) => <option key={doc.id} value={doc.id}>{doc.title}</option>)}
-            </select>
-          </label>
-          <label>难度
-            <select value={filters.difficulty} onChange={(event) => update({ difficulty: event.target.value })}>
-              <option value="">全部</option>
-              {[1, 2, 3, 4, 5].map((level) => <option key={level} value={level}>{level}</option>)}
-            </select>
-          </label>
-          <label>作业本
-            <select value={filters.jojo} onChange={(event) => update({ jojo: event.target.value })}>
-              <option value="">全部</option>
-              <option value="partial">部分对</option>
-              <option value="wrong">做错了</option>
-              <option value="correct">做对了</option>
-              <option value="note">有批注</option>
-              <option value="none">没有记录</option>
-            </select>
-          </label>
-        </div>
+          <div className="filter-grid">
+            <label>章节
+              <select value={filters.chapter} onChange={(event) => update({ chapter: event.target.value, lesson: "" })}>
+                <option value="">全部</option>
+                {chapters.map((chapter) => (
+                  <option key={chapter.id} value={chapter.id}>{chapter.title}</option>
+                ))}
+              </select>
+            </label>
+            <label>活动
+              <select value={filters.lesson} onChange={(event) => update({ lesson: event.target.value })}>
+                <option value="">全部</option>
+                {lessons.map((lesson) => <option key={lesson} value={lesson}>{lesson}</option>)}
+              </select>
+            </label>
+            <label>知识点
+              <select value={filters.kp} onChange={(event) => update({ kp: event.target.value })}>
+                <option value="">全部</option>
+                {knowledgeDocs.map((doc) => <option key={doc.id} value={doc.id}>{doc.title}</option>)}
+              </select>
+            </label>
+            <label>难度
+              <select value={filters.difficulty} onChange={(event) => update({ difficulty: event.target.value })}>
+                <option value="">全部</option>
+                {[1, 2, 3, 4, 5].map((level) => <option key={level} value={level}>{level}</option>)}
+              </select>
+            </label>
+            <label>作业本
+              <select value={filters.jojo} onChange={(event) => update({ jojo: event.target.value })}>
+                <option value="">全部</option>
+                <option value="partial">部分对</option>
+                <option value="wrong">做错了</option>
+                <option value="correct">做对了</option>
+                <option value="note">有批注</option>
+                <option value="none">没有记录</option>
+              </select>
+            </label>
+          </div>
         </div>
         {active ? <button type="button" className="btn tiny secondary" onClick={() => { setText(""); update(EMPTY_FILTERS); }}>清除筛选</button> : null}
       </div>

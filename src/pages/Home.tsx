@@ -7,7 +7,7 @@ import { MathText } from "../components/MathText";
 import { formatWhen } from "../lib/text";
 import { useUser } from "../lib/user";
 import { EmptyNote, useTitle } from "../components/Ui";
-import { ClockIcon, Fox } from "../components/Icons";
+import { BauhausComposition, ClockIcon } from "../components/Icons";
 
 export function Home() {
   useTitle("首页");
@@ -27,19 +27,37 @@ export function Home() {
   return (
     <div className="page" data-page="home">
       <header className="hero">
-        <Fox size={72} />
-        <div>
-          <p className="eyebrow">高思四年级秋季</p>
+        <div className="hero-copy">
+          <p className="eyebrow">● ▲ ■ BAUHAUS MATHEMATIK · 高思四年级秋季</p>
           <h1>你好，Jojo</h1>
           <p className="lede">{greeting}</p>
+        </div>
+        <div className="hero-mural" aria-hidden="true">
+          <BauhausComposition />
         </div>
       </header>
 
       <section className="stats" aria-label="学习概况">
-        <Link to="/questions" className="stat"><strong>{questions.length}</strong><span>题库</span></Link>
-        <Link to="/mistakes" className={todo.length ? "stat attention" : "stat"}><strong>{todo.length}</strong><span>待复习</span></Link>
-        <Link to="/knowledge" className="stat"><strong>{knowledgeDocs.length}</strong><span>知识点</span></Link>
-        <Link to="/practice" className="stat good"><strong>{practiced}</strong><span>会了</span></Link>
+        <Link to="/questions" className="stat">
+          <span className="stat-index"><span>№ 01</span><span>●</span></span>
+          <strong>{questions.length}</strong>
+          <span>题库</span>
+        </Link>
+        <Link to="/mistakes" className={todo.length ? "stat attention" : "stat"}>
+          <span className="stat-index"><span>№ 02</span><span>▲</span></span>
+          <strong>{todo.length}</strong>
+          <span>待复习</span>
+        </Link>
+        <Link to="/knowledge" className="stat">
+          <span className="stat-index"><span>№ 03</span><span>■</span></span>
+          <strong>{knowledgeDocs.length}</strong>
+          <span>知识点</span>
+        </Link>
+        <Link to="/practice" className="stat good">
+          <span className="stat-index"><span>№ 04</span><span>◆</span></span>
+          <strong>{practiced}</strong>
+          <span>会了</span>
+        </Link>
       </section>
 
       <section className="jump" aria-label="快捷入口">
@@ -47,13 +65,16 @@ export function Home() {
         <Link to="/lectures/gs-autumn-4-l01" className="btn secondary">第 1 讲</Link>
         <Link to="/lectures/gs-autumn-4-l02" className="btn secondary">第 2 讲</Link>
         <Link to="/mistakes/print" className="btn secondary">打印错题</Link>
+        <Link to="/reading-check" className="btn secondary">排版样例</Link>
       </section>
+
       {due.length > 0 ? (
         <Link to="/review" className="callout">
           <ClockIcon />
           <span>今天有 {due.length} 道到了复习时间</span>
         </Link>
       ) : null}
+
       {data.practiceLog.length > 0 ? (
         <section className="panel">
           <h2>最近练习</h2>
@@ -103,7 +124,7 @@ export function Home() {
         </div>
         <div className="panel">
           <h2>知识点掌握</h2>
-          <p className="muted">色条表示还要复习的比例，旁边写着道数。</p>
+          <p className="muted">几何色块表示还要复习的比例，右侧标注题数。</p>
           <ul className="kp-bars">
             {stats.map((item) => (
               <li key={item.id}>
@@ -122,11 +143,11 @@ export function Home() {
 
       <h2>三门课</h2>
       <div className="book-grid">
-        {tracks.map((track) => {
+        {tracks.map((track, idx) => {
           const ready = track.lectures.filter((lecture) => lecture.status === "已收录");
           return (
-            <Link key={track.id} to="/lectures" className="book-card">
-              <span className="pill tone-green">{track.publisher}</span>
+            <Link key={track.id} to="/lectures" className={`book-card tone-cat-${idx % 4}`}>
+              <span className="pill tone-amber">{track.publisher}</span>
               <h3>{track.title}</h3>
               <p>{ready.length > 0 ? ready.map((lecture) => lecture.title).join("、") : "讲次待补"}</p>
             </Link>
@@ -140,7 +161,11 @@ export function Home() {
           const own = questions.filter((question) => question.book === book.id);
           const lecture = own[0] ? lectureOfQuestion(own[0]) : undefined;
           return (
-            <Link key={book.id} to={`/questions?book=${book.id}`} className={`book-card tone-${book.id.endsWith("-dp") ? "daily" : book.id.endsWith("-hw") ? "hw" : "book"}`}>
+            <Link
+              key={book.id}
+              to={`/questions?book=${book.id}`}
+              className={`book-card tone-${book.id.endsWith("-dp") ? "daily" : book.id.endsWith("-hw") ? "hw" : "book"}`}
+            >
               <span className="pill">{bookShort(book.id)}</span>
               <h3>{book.title}</h3>
               <p>{own.length} 道 · {book.grade} 年级 · {book.term}</p>
@@ -149,8 +174,10 @@ export function Home() {
           );
         })}
       </div>
+
       <p className="credit">
-        <a href={`${import.meta.env.BASE_URL}third-party/ui-ux-pro-max-skill-LICENSE.txt`}>界面配色与交互参考 ui-ux-pro-max-skill（MIT）</a>
+        <span>BAUHAUS EDITION · WEIMAR / DESSAU GEOMETRIC SYSTEM</span>
+        <a href={`${import.meta.env.BASE_URL}third-party/ui-ux-pro-max-skill-LICENSE.txt`}>界面与许可参考声明（MIT）</a>
       </p>
     </div>
   );

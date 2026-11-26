@@ -19,6 +19,7 @@ export function QuestionDetail() {
     return (
       <div className="page narrow" data-page="question">
         <header className="page-head">
+          <p className="eyebrow">404 · QUESTION</p>
           <h1>题库里没有这道题</h1>
           <p className="lede">它可能还没录入。</p>
         </header>
@@ -46,7 +47,7 @@ export function QuestionDetail() {
         <span>{question.chapter} {question.chapter_title}</span>
       </nav>
       <article className="article">
-        <div className="q-card-top">
+        <div className="q-card-top" style={{ margin: "-20px -20px 16px" }}>
           <TypePill type={question.type} />
           <Pips value={question.difficulty} />
           <span className="page-no">第 {question.page} 页</span>
@@ -55,8 +56,12 @@ export function QuestionDetail() {
         <h1>{question.lesson || question.chapter_title}</h1>
         {book ? <p className="muted">{book.title}</p> : null}
         {question.tags.some((tag) => tag !== question.type) ? (
-          <div className="q-card-tags">
-            {question.tags.filter((tag) => tag !== question.type).map((tag) => <span key={tag} className={tag.startsWith("同题:") ? "tag same" : "tag"}>{tag.startsWith("同题:") ? "同题" : tag}</span>)}
+          <div className="q-card-tags" style={{ padding: 0, margin: "10px 0" }}>
+            {question.tags.filter((tag) => tag !== question.type).map((tag) => (
+              <span key={tag} className={tag.startsWith("同题:") ? "tag same" : "tag"}>
+                {tag.startsWith("同题:") ? "同题" : tag}
+              </span>
+            ))}
           </div>
         ) : null}
         <section className="stem-block" aria-label="题干">
@@ -71,16 +76,16 @@ export function QuestionDetail() {
         ) : null}
         <Reveal kicker="答案" closedLabel="点一点，看答案" openLabel="收起答案" text={question.answer} empty="还没有答案" />
         <Reveal kicker="解析" closedLabel="点一点，看解析" openLabel="收起解析" text={question.solution} empty="还没有解析" />
-        <div className="choice-row">
+        <div className="choice-row" style={{ marginTop: "16px" }}>
           <button type="button" className={mark === "会了" ? "choice good on" : "choice good"} aria-pressed={mark === "会了"} disabled={storage.practiceBlocked} onClick={() => setPractice(question.id, "会了")}>会了</button>
           <button type="button" className={mark === "不会" ? "choice bad on" : "choice bad"} aria-pressed={mark === "不会"} disabled={storage.practiceBlocked} onClick={() => setPractice(question.id, "不会")}>不会</button>
         </div>
-        <div className="row-actions">
+        <div className="row-actions" style={{ marginTop: "12px" }}>
           <Link className="btn secondary" to={`/practice?ids=${question.id}`}>再练这题</Link>
           <Link className="btn secondary" to={`/review?id=${question.id}`}>间隔复习评分</Link>
         </div>
         {scheduled ? <p className="muted">间隔复习下次到期 {formatWhen(scheduled.due)}。这不改变作业本状态。</p> : null}
-        <div className="q-card-tags">
+        <div className="q-card-tags" style={{ padding: 0, marginTop: "14px" }}>
           {question.knowledge_points.map((kp) => (
             <Link key={kp} className="tag quiet" to={`/knowledge/${kp}`}>{knowledgeById.get(kp)?.title ?? kp}</Link>
           ))}
@@ -98,23 +103,28 @@ export function QuestionDetail() {
           </section>
         ) : <EmptyNote>作业本上没有这道题的作答记录。</EmptyNote>}
         {reasons.length === 0 ? (
-          <button type="button" className="btn secondary" onClick={() => addManual(question.id)}>加入错题集</button>
+          <div style={{ marginTop: "14px" }}>
+            <button type="button" className="btn secondary" onClick={() => addManual(question.id)}>加入错题集</button>
+          </div>
         ) : (
           <div className="mistake-actions">
-            <p>已在错题集：{reasons.join("、")}。</p>
-            {!isWorkbookMistake(question) ? (
-              <button type="button" className="btn secondary" onClick={() => removeFromMistakes(question.id)}>移出错题集</button>
-            ) : <p className="muted">作业本上的错题会留在错题集里，学会了可以标成已掌握。</p>}
-            <button type="button" className={data.mastered[question.id] ? "btn" : "btn secondary"} aria-pressed={Boolean(data.mastered[question.id])} onClick={() => setMastered(question.id, !data.mastered[question.id])}>
-              {data.mastered[question.id] ? "已掌握" : "标记掌握"}
-            </button>
+            <p style={{ margin: 0, fontWeight: 750 }}>已在错题集：{reasons.join("、")}。</p>
+            <div className="row-actions">
+              {!isWorkbookMistake(question) ? (
+                <button type="button" className="btn secondary" onClick={() => removeFromMistakes(question.id)}>移出错题集</button>
+              ) : null}
+              <button type="button" className={data.mastered[question.id] ? "btn" : "btn secondary"} aria-pressed={Boolean(data.mastered[question.id])} onClick={() => setMastered(question.id, !data.mastered[question.id])}>
+                {data.mastered[question.id] ? "已掌握" : "标记掌握"}
+              </button>
+            </div>
+            {isWorkbookMistake(question) ? <p className="muted" style={{ margin: 0 }}>作业本上的错题会留在错题集里，学会了可以标成已掌握。</p> : null}
             <NoteEditor questionId={question.id} />
           </div>
         )}
       </article>
       <nav className="pager" aria-label="前后题目">
-        {prev ? <Link to={`/questions/${prev.id}`}>上一题</Link> : <span />}
-        {next ? <Link to={`/questions/${next.id}`}>下一题</Link> : <span />}
+        {prev ? <Link to={`/questions/${prev.id}`}>← 上一题</Link> : <span />}
+        {next ? <Link to={`/questions/${next.id}`}>下一题 →</Link> : <span />}
       </nav>
     </div>
   );

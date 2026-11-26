@@ -6,7 +6,7 @@ export function NotFound() {
   return (
     <div className="page narrow" data-page="missing">
       <header className="page-head">
-        <p className="eyebrow">走错了</p>
+        <p className="eyebrow">ERROR 404 · 走错了</p>
         <h1>这个页面不存在</h1>
         <p className="lede">题库、讲次和错题都还在。</p>
       </header>

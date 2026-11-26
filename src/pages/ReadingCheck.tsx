@@ -25,8 +25,9 @@ export function ReadingCheck() {
   return (
     <div className="page narrow" data-page="reading">
       <header className="page-head">
+        <p className="eyebrow">TYPOGRAPHY · SPECIMEN SHEET</p>
         <h1>排版样例</h1>
-        <p className="lede">这页是合成的阅读样例，用来检查中文、小问和公式怎么排。不是题库里的题，也没有学习记录。</p>
+        <p className="lede">这页是包豪斯网格下的阅读与公式基准样例，用来检查中文、小问、表格和超长公式的容纳表现。</p>
       </header>
       <article className="article">
         <section className="stem-block" aria-label="题干">
@@ -34,11 +35,13 @@ export function ReadingCheck() {
           <MathText flow="stem">{STEM}</MathText>
         </section>
         <figure className="figure">
-          <svg viewBox="0 0 240 96" width="240" height="96" role="img" aria-label="样例：一条长 12、宽 8 的长方形">
-            <rect x="8" y="16" width="180" height="64" fill="#fff7ed" stroke="#9a3412" strokeWidth="3" />
-            <text x="98" y="54" textAnchor="middle" fontSize="16" fill="#0f172a">12 × 8</text>
+          <svg viewBox="0 0 260 110" width="260" height="110" role="img" aria-label="样例：一条长 12、宽 8 的包豪斯几何长方形">
+            <rect x="12" y="14" width="180" height="80" fill="#F2B705" stroke="#121212" strokeWidth="3" />
+            <rect x="12" y="14" width="60" height="80" fill="#1A4B9C" stroke="#121212" strokeWidth="3" />
+            <circle cx="222" cy="54" r="24" fill="#D92B2B" stroke="#121212" strokeWidth="3" />
+            <text x="132" y="60" textAnchor="middle" fontWeight="800" fontSize="16" fill="#121212">12 × 8</text>
           </svg>
-          <figcaption>样例插图</figcaption>
+          <figcaption>BAUHAUS GEOMETRIC SPECIMEN · 样例插图</figcaption>
         </figure>
         <Reveal kicker="答案" closedLabel="点一点，看答案" openLabel="收起答案" text={ANSWER} empty="还没有答案" />
         <Reveal kicker="解析" closedLabel="点一点，看解析" openLabel="收起解析" text={SOLUTION} empty="还没有解析" />

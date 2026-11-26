@@ -4,16 +4,24 @@ import type { JojoStatus, QuestionType } from "../types";
 
 export function useTitle(title: string) {
   useEffect(() => {
-    document.title = title === "首页" ? PRODUCT_NAME : `${title} · ${PRODUCT_NAME}`;
+    document.title = title === "首页" ? `${PRODUCT_NAME} · BAUHAUS` : `${title} · ${PRODUCT_NAME}`;
   }, [title]);
 }
 
 const TYPE_TONE: Record<QuestionType, string> = {
-  例题: "green",
-  试一试: "sky",
+  例题: "sky",
+  试一试: "amber",
   实战: "orange",
-  练习: "amber",
+  练习: "green",
   拓展: "rose",
+};
+
+const TYPE_GLYPH: Record<QuestionType, string> = {
+  例题: "●",
+  试一试: "▲",
+  实战: "■",
+  练习: "◆",
+  拓展: "★",
 };
 
 export function Pill({ children, tone = "neutral" }: { children: ReactNode; tone?: string }) {
@@ -24,19 +32,24 @@ function StatusMark({ status }: { status: JojoStatus }) {
   const path = status === "correct"
     ? "M5 12.5 9.2 16.5 19 7.5"
     : status === "wrong"
-      ? "M8 8l8 8M16 8l-8 8"
+      ? "M7 7l10 10M17 7L7 17"
       : status === "partial"
         ? "M6 12h12"
         : "M12 8v5M12 16.5h.01";
   return (
-    <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round">
+    <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="square">
       <path d={path} />
     </svg>
   );
 }
 
 export function TypePill({ type }: { type: QuestionType }) {
-  return <Pill tone={TYPE_TONE[type]}>{type}</Pill>;
+  return (
+    <Pill tone={TYPE_TONE[type]}>
+      <span aria-hidden="true">{TYPE_GLYPH[type]}</span>
+      {type}
+    </Pill>
+  );
 }
 
 export function Pips({ value }: { value: number }) {
@@ -62,7 +75,7 @@ const STATUS_LABEL: Record<JojoStatus, string> = {
 
 const STATUS_TONE: Record<JojoStatus, string> = {
   correct: "green",
-  wrong: "rose",
+  wrong: "orange",
   partial: "amber",
   unclear: "neutral",
 };
