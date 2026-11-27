@@ -45,13 +45,9 @@ export function Review() {
       <header className="page-head">
         <p className="eyebrow">MODUL 07 · FSRS SPACED REPETITION</p>
         <h1>间隔复习</h1>
-        <p>
-          看完答案后，自己选没记住、有点难、记住了或很熟。这四项对应 Again、Hard、Good、Easy，用来算下次什么时候再看。
-          作业本上的对错写在题目文件里，这里不会改，也不会上传。点练习里的「会了」也不会自动变成「记住了」。错题集里标成已掌握，也不会抹掉这里的到期日。
-        </p>
-        <p className="muted">
-          周日在讲次页用同一个种子重印变式，那是另一份纸，不读这张到期表。评分另外记在这台浏览器里。
-          <a href={`${import.meta.env.BASE_URL}third-party/ts-fsrs-LICENSE.txt`}> ts-fsrs 许可</a>
+        <p className="lede">
+          看答案后手动按四档评分计算下次到期日，仅保存在本机，不改动原作业本记录。
+          {" "}<a href={`${import.meta.env.BASE_URL}third-party/ts-fsrs-LICENSE.txt`}>ts-fsrs 许可</a>
         </p>
       </header>
 

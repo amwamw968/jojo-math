@@ -56,4 +56,14 @@ describe("首页搜索（题目与知识点）", () => {
     assert.ok(result.questions.length > 0);
     assert.ok(result.questions.every((q) => q.book.includes("gs4a")));
   });
+
+  it("原有 25 个知识点均具备可检索的后续拓展延伸", () => {
+    const original25 = knowledgeIndex.slice(0, 25).map((entry) => entry.id);
+    for (const id of original25) {
+      const extensions = docs.filter((doc) => doc.prerequisites.includes(id));
+      assert.ok(extensions.length > 0, `知识点 ${id} 缺少拓展延伸`);
+    }
+    const found = searchKnowledge(docs, "捆绑法");
+    assert.ok(found.some((doc) => doc.id === "count-bundling-insertion"));
+  });
 });

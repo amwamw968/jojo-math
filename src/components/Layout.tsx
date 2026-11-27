@@ -78,8 +78,8 @@ export function Layout() {
         </div>
 
         <p className="sidebar-foot">
-          题目收纳在本地仓库文件。练习与间隔复习评分保存在本机浏览器，支持 JSON 备份。{" "}
-          <a href={`${import.meta.env.BASE_URL}third-party/ui-ux-pro-max-skill-LICENSE.txt`}>许可声明</a>
+          数据本地存储 · 支持 JSON 备份 ·{" "}
+          <a href={`${import.meta.env.BASE_URL}third-party/ui-ux-pro-max-skill-LICENSE.txt`}>许可</a>
         </p>
       </aside>
 

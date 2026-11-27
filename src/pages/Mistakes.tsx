@@ -27,8 +27,10 @@ export function Mistakes() {
       <header className="page-head">
         <p className="eyebrow">MODUL 05 · MISTAKE DOSSIER</p>
         <h1>错题集</h1>
-        <p className="lede">作业本上做错或部分对的题，加上练习时点了「不会」或手动加入的题。做对了但有批注的题不会自动进来。共 {all.length} 道，待复习 {all.filter((question) => !data.mastered[question.id]).length} 道。</p>
-        <p className="muted">再练只记会了或不会。间隔复习要另外评分，不会把作业本的对错换算过去。{due.length ? `今天有 ${due.length} 道到了复习时间。` : "还没有到期限的复习评分。"}</p>
+        <p className="lede">
+          共 {all.length} 道，待复习 {all.filter((question) => !data.mastered[question.id]).length} 道
+          {due.length ? ` · 今日到期 ${due.length} 道` : ""}。
+        </p>
       </header>
       <div className="chips">
         <button type="button" className={filter === "todo" ? "chip on" : "chip"} aria-pressed={filter === "todo"} onClick={() => setFilter("todo")}>待复习</button>

@@ -20,6 +20,8 @@ export function KnowledgeDetail() {
   }
   const related = questions.filter((question) => question.knowledge_points.includes(doc.id));
   const nextDocs = knowledgeDocs.filter((item) => item.prerequisites.includes(doc.id));
+  const isExt = doc.title.includes("（拓展）");
+
   return (
     <div className="page narrow" data-page="knowledge">
       <nav className="crumbs" aria-label="面包屑">
@@ -27,7 +29,7 @@ export function KnowledgeDetail() {
         <span aria-hidden="true">/</span>
         <span>{doc.category}</span>
         <span aria-hidden="true">/</span>
-        <span className="page-no">{doc.id}</span>
+        <span className={isExt ? "pill tone-orange" : "pill tone-sky"}>{isExt ? "★ 拓展" : "● 核心"}</span>
       </nav>
       <article className="article knowledge">
         <MathText>{doc.body}</MathText>
@@ -36,10 +38,20 @@ export function KnowledgeDetail() {
         <section className="panel relation" aria-label="知识关系">
           {doc.prerequisites.length > 0 ? (
             <div>
-              <h2>先修</h2>
+              <h2>先修基础</h2>
               <div className="chips">
                 {doc.prerequisites.map((prereqId) => (
                   <Link key={prereqId} className="chip" to={`/knowledge/${prereqId}`}>{knowledgeById.get(prereqId)?.title ?? prereqId}</Link>
+                ))}
+              </div>
+            </div>
+          ) : null}
+          {nextDocs.length > 0 ? (
+            <div>
+              <h2>拓展延伸 · 接着可以学</h2>
+              <div className="chips">
+                {nextDocs.map((item) => (
+                  <Link key={item.id} className="chip on" to={`/knowledge/${item.id}`}>{item.title}</Link>
                 ))}
               </div>
             </div>
@@ -54,30 +66,25 @@ export function KnowledgeDetail() {
               </div>
             </div>
           ) : null}
-          {nextDocs.length > 0 ? (
-            <div>
-              <h2>接着可以学</h2>
-              <div className="chips">
-                {nextDocs.map((item) => (
-                  <Link key={item.id} className="chip" to={`/knowledge/${item.id}`}>{item.title}</Link>
-                ))}
-              </div>
-            </div>
-          ) : null}
         </section>
       ) : null}
-      <h2>用到这篇的题目</h2>
-      {related.length === 0 ? <EmptyNote>还没有题目用到这篇。</EmptyNote> : null}
-      <ul className="plain-list">
-        {related.map((question) => (
-          <li key={question.id}>
-            <Link to={`/questions/${question.id}`}>
-              <strong>{bookShort(question.book)} · {question.type}</strong>
-              <MathText flow="stem">{question.stem}</MathText>
-            </Link>
-          </li>
-        ))}
-      </ul>
+      <h2>关联题目（{related.length}）</h2>
+      {related.length === 0 ? (
+        <EmptyNote>
+          本篇为拓展延伸专题，可先从上方「先修基础」或「相关知识点」查看配套练习题。
+        </EmptyNote>
+      ) : (
+        <ul className="plain-list">
+          {related.map((question) => (
+            <li key={question.id}>
+              <Link to={`/questions/${question.id}`}>
+                <strong>{bookShort(question.book)} · {question.type}</strong>
+                <MathText flow="stem">{question.stem}</MathText>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   );
 }

@@ -749,16 +749,21 @@ button:disabled {
 
 .home-search-icon {
   position: absolute;
-  left: 12px;
+  left: 14px;
   top: 50%;
   transform: translateY(-50%);
   display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
   color: var(--ink);
   pointer-events: none;
+  z-index: 1;
 }
 
-.home-search-input {
-  padding-left: 42px;
+.search.home-search-input {
+  padding: 10px 14px 10px 46px;
   min-height: 48px;
   font-size: 1rem;
   font-weight: 700;

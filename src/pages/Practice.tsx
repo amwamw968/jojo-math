@@ -74,8 +74,7 @@ export function Practice() {
         <header className="page-head">
           <p className="eyebrow">MODUL 04 · PRACTICE WORKSHOP</p>
           <h1>练习</h1>
-          <p className="lede">先自己算，想看答案再点开。会了、不会和跳过都记在这台设备上，刷新还在。</p>
-          <p className="muted">这不会改作业本上的对错，也不会自动变成间隔复习评分。</p>
+          <p className="lede">先独立作答再核对解析，记录保存在本机浏览器。</p>
         </header>
         <div className="panel" style={{ display: "grid", gap: "14px" }}>
           <label className="field">范围

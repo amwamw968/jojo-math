@@ -123,5 +123,65 @@
     "id": "count-group-dedup",
     "title": "分组去重（拓展）",
     "category": "计数"
+  },
+  {
+    "id": "arith-odd-even-squares",
+    "title": "奇偶数平方和与隔项平方差（拓展）",
+    "category": "计算"
+  },
+  {
+    "id": "arith-double-mountain",
+    "title": "双山峰与折线数列转化（拓展）",
+    "category": "计算"
+  },
+  {
+    "id": "arith-telescoping-products",
+    "title": "裂项相消法求连续乘积和（拓展）",
+    "category": "计算"
+  },
+  {
+    "id": "arith-cube-odd-even",
+    "title": "奇偶数立方和与幂和对比（拓展）",
+    "category": "计算"
+  },
+  {
+    "id": "fib-golden-identities",
+    "title": "斐波那契数列的奇偶与前缀和性质（拓展）",
+    "category": "计算"
+  },
+  {
+    "id": "exp-last-digit-cycle",
+    "title": "幂的个位数字周期规律（拓展）",
+    "category": "计算"
+  },
+  {
+    "id": "exp-same-exponent-compare",
+    "title": "化同指数与中间值比较幂的大小（拓展）",
+    "category": "计算"
+  },
+  {
+    "id": "exp-scientific-powers",
+    "title": "整十幂配对与位数估算（拓展）",
+    "category": "计算"
+  },
+  {
+    "id": "pigeon-remainder-pairing",
+    "title": "按余数与互补配对造抽屉（拓展）",
+    "category": "计数"
+  },
+  {
+    "id": "count-bundling-insertion",
+    "title": "捆绑法与插空法（拓展）",
+    "category": "计数"
+  },
+  {
+    "id": "count-complement-counting",
+    "title": "正难则反（排除法）与隔板法入门（拓展）",
+    "category": "计数"
+  },
+  {
+    "id": "count-necklace-symmetry",
+    "title": "翻转去重与对称图形计数（拓展）",
+    "category": "计数"
   }
 ]

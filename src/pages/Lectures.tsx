@@ -10,7 +10,7 @@ export function Lectures() {
       <header className="page-head">
         <p className="eyebrow">MODUL 02 · SYLLABUS</p>
         <h1>讲次</h1>
-        <p className="lede">三门课分开排。只有已经核对过的讲次才写标题，其余标成待补。</p>
+        <p className="lede">按课程分列已收录讲次与待补进度。</p>
       </header>
       {tracks.map((track, trackIdx) => (
         <section key={track.id}>

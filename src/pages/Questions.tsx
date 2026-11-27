@@ -69,7 +69,7 @@ export function Questions() {
       <header className="page-head">
         <p className="eyebrow">MODUL 03 · ARCHIVE INDEX</p>
         <h1>题库</h1>
-        <p className="lede">共 <strong aria-live="polite">{list.length}</strong> 道。可以按书、章节、知识点、题型和难度检索。</p>
+        <p className="lede">共 <strong aria-live="polite">{list.length}</strong> 道，支持按书目、题型、知识点与难度筛选。</p>
       </header>
       <div className="filters">
         <div className="filter-row">
