@@ -134,3 +134,10 @@ export const ClockIcon = () => (
     <polyline points="12,7 12,12.5 16,15" />
   </Svg>
 );
+
+export const SearchIcon = () => (
+  <Svg>
+    <circle cx="10.5" cy="10.5" r="6.5" />
+    <line x1="15.5" y1="15.5" x2="21" y2="21" />
+  </Svg>
+);

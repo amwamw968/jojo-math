@@ -8,6 +8,7 @@ import { formatWhen } from "../lib/text";
 import { useUser } from "../lib/user";
 import { EmptyNote, useTitle } from "../components/Ui";
 import { BauhausComposition, ClockIcon } from "../components/Icons";
+import { HomeSearch } from "../components/HomeSearch";
 
 export function Home() {
   useTitle("首页");
@@ -36,6 +37,8 @@ export function Home() {
           <BauhausComposition />
         </div>
       </header>
+
+      <HomeSearch />
 
       <section className="stats" aria-label="学习概况">
         <Link to="/questions" className="stat">
