@@ -33,5 +33,12 @@
     "publisher": "学而思",
     "grade": 4,
     "term": "秋季"
+  },
+  {
+    "id": "g4c-mid",
+    "title": "四年级 C+班 期中自检",
+    "publisher": "其他",
+    "grade": 4,
+    "term": "秋季"
   }
 ]
