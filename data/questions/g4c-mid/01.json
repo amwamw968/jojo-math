@@ -1,0 +1,413 @@
+[
+  {
+    "id": "g4c-mid-01-001",
+    "book": "g4c-mid",
+    "chapter": "01",
+    "chapter_title": "期中自检",
+    "lesson": "一、填空",
+    "type": "练习",
+    "page": 1,
+    "knowledge_points": [
+      "arith-diff-of-squares"
+    ],
+    "difficulty": 1,
+    "stem": "计算：$58^{2}-42^{2}=$ ______。",
+    "figure": null,
+    "answer": "$1600$",
+    "solution": "用平方差公式：$a^{2}-b^{2}=(a+b)(a-b)$。\n\n$58^{2}-42^{2}=(58+42)\\times(58-42)=100\\times16=1600$。",
+    "jojo": {
+      "answer": "1600",
+      "status": "correct",
+      "note": ""
+    },
+    "tags": [
+      "第1题",
+      "期中自检",
+      "扫描页:1"
+    ]
+  },
+  {
+    "id": "g4c-mid-01-002",
+    "book": "g4c-mid",
+    "chapter": "01",
+    "chapter_title": "期中自检",
+    "lesson": "一、填空",
+    "type": "练习",
+    "page": 1,
+    "knowledge_points": [
+      "arith-mountain-sum",
+      "arith-double-mountain"
+    ],
+    "difficulty": 2,
+    "stem": "计算：$4+8+12+\\cdots+28+32+28+\\cdots+12+8+4=$ ______。",
+    "figure": null,
+    "answer": "$256$",
+    "solution": "每一项都提出 $4$：$4\\times(1+2+3+\\cdots+7+8+7+\\cdots+2+1)$。\n\n括号里是山顶为 $8$ 的山峰数列，和是 $8^{2}=64$。\n\n所以原式 $=4\\times64=256$。\n\n也可以想：两边对称加起来是 $2\\times(4+8+\\cdots+28)+32$，中间 $4$ 到 $28$ 是 $7$ 个数，$2\\times\\dfrac{(4+28)\\times7}{2}+32=224+32=256$。",
+    "jojo": {
+      "answer": "508",
+      "status": "wrong",
+      "note": "把山峰数列当成了别的式子，算出 $512-4=508$，正确答案是 $4\\times8^{2}=256$。"
+    },
+    "tags": [
+      "第2题",
+      "期中自检",
+      "扫描页:1",
+      "错题"
+    ]
+  },
+  {
+    "id": "g4c-mid-01-003",
+    "book": "g4c-mid",
+    "chapter": "01",
+    "chapter_title": "期中自检",
+    "lesson": "一、填空",
+    "type": "练习",
+    "page": 1,
+    "knowledge_points": [
+      "count-permutation",
+      "count-combination"
+    ],
+    "difficulty": 1,
+    "stem": "计算：(1) $A_{5}^{2}=$ ______；(2) $C_{8}^{3}=$ ______。",
+    "figure": null,
+    "answer": "(1) $20$；(2) $56$",
+    "solution": "(1) $A_{5}^{2}=5\\times4=20$。\n\n(2) $C_{8}^{3}=\\dfrac{8\\times7\\times6}{3\\times2\\times1}=56$。",
+    "jojo": {
+      "answer": "(1) 20；(2) 56",
+      "status": "correct",
+      "note": ""
+    },
+    "tags": [
+      "第3题",
+      "期中自检",
+      "扫描页:1"
+    ]
+  },
+  {
+    "id": "g4c-mid-01-004",
+    "book": "g4c-mid",
+    "chapter": "01",
+    "chapter_title": "期中自检",
+    "lesson": "一、填空",
+    "type": "练习",
+    "page": 1,
+    "knowledge_points": [
+      "count-permutation"
+    ],
+    "difficulty": 1,
+    "stem": "小高、墨莫、聪聪和明明四人站成一排照相，那么一共有 ______ 种不同的站法。",
+    "figure": null,
+    "answer": "$24$",
+    "solution": "四人站成一排，位置有先后，是排列：$A_{4}^{4}=4\\times3\\times2\\times1=24$。",
+    "jojo": {
+      "answer": "24",
+      "status": "correct",
+      "note": ""
+    },
+    "tags": [
+      "第4题",
+      "期中自检",
+      "扫描页:1"
+    ]
+  },
+  {
+    "id": "g4c-mid-01-005",
+    "book": "g4c-mid",
+    "chapter": "01",
+    "chapter_title": "期中自检",
+    "lesson": "一、填空",
+    "type": "练习",
+    "page": 1,
+    "knowledge_points": [
+      "app-twice-more-relation"
+    ],
+    "difficulty": 2,
+    "stem": "一家店里有 $20$ 只小猫，小猫的数量是小狗的两倍多 $4$ 只，那么小狗有 ______ 只。",
+    "figure": null,
+    "answer": "$8$",
+    "solution": "设小狗有 $x$ 只。小猫是小狗的两倍多 $4$ 只，就是：$2x+4=20$。\n\n$2x=16$，$x=8$。\n\n所以小狗有 $8$ 只。",
+    "jojo": {
+      "answer": "44",
+      "status": "wrong",
+      "note": "把「小猫是小狗的两倍多4」反着算成了 $2\\times20+4=44$，正确方程是 $2x+4=20$，小狗 $8$ 只。"
+    },
+    "tags": [
+      "第5题",
+      "期中自检",
+      "扫描页:1",
+      "错题"
+    ]
+  },
+  {
+    "id": "g4c-mid-01-006",
+    "book": "g4c-mid",
+    "chapter": "01",
+    "chapter_title": "期中自检",
+    "lesson": "一、填空",
+    "type": "练习",
+    "page": 1,
+    "knowledge_points": [
+      "app-segment-equation"
+    ],
+    "difficulty": 2,
+    "stem": "自行车越野赛全程 $410$ 千米，被分成 $18$ 个路段，其中一部分路段长 $20$ 千米，其余路段长 $25$ 千米，长 $20$ 千米的路段有 ______ 个。",
+    "figure": null,
+    "answer": "$8$",
+    "solution": "设长 $20$ 千米的路段有 $x$ 个，那么长 $25$ 千米的有 $18-x$ 个。\n\n$20x+25(18-x)=410$\n\n$20x+450-25x=410$\n\n$-5x=-40$\n\n$x=8$。",
+    "jojo": {
+      "answer": "8",
+      "status": "correct",
+      "note": ""
+    },
+    "tags": [
+      "第6题",
+      "期中自检",
+      "扫描页:1"
+    ]
+  },
+  {
+    "id": "g4c-mid-01-007",
+    "book": "g4c-mid",
+    "chapter": "01",
+    "chapter_title": "期中自检",
+    "lesson": "一、填空",
+    "type": "练习",
+    "page": 1,
+    "knowledge_points": [
+      "count-combination",
+      "count-complement-counting"
+    ],
+    "difficulty": 2,
+    "stem": "从 $5$ 名男生和 $4$ 名女生中任意选出 $3$ 人做值日，其中至少有 $1$ 名男生，一共有 ______ 种不同的选法。",
+    "figure": null,
+    "answer": "$80$",
+    "solution": "分三种情况：\n\n- $1$ 男 $2$ 女：$C_{5}^{1}\\cdot C_{4}^{2}=5\\times6=30$\n- $2$ 男 $1$ 女：$C_{5}^{2}\\cdot C_{4}^{1}=10\\times4=40$\n- $3$ 男 $0$ 女：$C_{5}^{3}=10$\n\n一共 $30+40+10=80$。\n\n也可以用排除法：总共 $C_{9}^{3}=84$，减去全是女生的 $C_{4}^{3}=4$，得 $80$。",
+    "jojo": {
+      "answer": "80",
+      "status": "correct",
+      "note": ""
+    },
+    "tags": [
+      "第7题",
+      "期中自检",
+      "扫描页:1"
+    ]
+  },
+  {
+    "id": "g4c-mid-01-008",
+    "book": "g4c-mid",
+    "chapter": "01",
+    "chapter_title": "期中自检",
+    "lesson": "一、填空",
+    "type": "练习",
+    "page": 1,
+    "knowledge_points": [
+      "app-meeting-chase"
+    ],
+    "difficulty": 3,
+    "stem": "甲、乙两人分别从 $A$、$B$ 两地同时出发相向而行，甲出发 $12$ 分钟后与乙相遇，此时乙走了 $600$ 米，乙又走了 $500$ 米时，甲刚好到达 $B$ 地，这时乙距离 $A$ 地 ______ 米。",
+    "figure": null,
+    "answer": "$220$",
+    "solution": "相遇时乙走了 $600$ 米，用了 $12$ 分钟，所以乙的速度是 $600\\div12=50$ 米/分。\n\n乙再走 $500$ 米要用 $500\\div50=10$ 分钟；这段时间里甲正好走完相遇点到 $B$ 的那段路，也就是乙已经走过的 $600$ 米，所以甲的速度是 $600\\div10=60$ 米/分。\n\n$AB$ 全长 $= (60+50)\\times12=1320$ 米。\n\n甲到达 $B$ 时一共走了 $22$ 分钟，乙走了 $22\\times50=1100$ 米，离 $A$ 地还剩 $1320-1100=220$ 米。",
+    "jojo": {
+      "answer": "220",
+      "status": "correct",
+      "note": ""
+    },
+    "tags": [
+      "第8题",
+      "期中自检",
+      "扫描页:1"
+    ]
+  },
+  {
+    "id": "g4c-mid-01-009",
+    "book": "g4c-mid",
+    "chapter": "01",
+    "chapter_title": "期中自检",
+    "lesson": "一、填空",
+    "type": "练习",
+    "page": 1,
+    "knowledge_points": [
+      "count-bundling-insertion"
+    ],
+    "difficulty": 2,
+    "stem": "6 名同学要站成一行照相，其中甲、乙必须相邻，丙、丁必须相邻，一共有 ______ 种符合要求的站法。",
+    "figure": null,
+    "answer": "$96$",
+    "solution": "把甲乙捆成一捆、丙丁捆成一捆，再加上另外 2 人，一共 4 个单位排队：$A_{4}^{4}=24$。\n\n甲乙内部可以互换：$A_{2}^{2}=2$；丙丁内部也可以互换：$A_{2}^{2}=2$。\n\n一共 $24\\times2\\times2=96$。",
+    "jojo": {
+      "answer": "96",
+      "status": "correct",
+      "note": ""
+    },
+    "tags": [
+      "第9题",
+      "期中自检",
+      "扫描页:1"
+    ]
+  },
+  {
+    "id": "g4c-mid-01-010",
+    "book": "g4c-mid",
+    "chapter": "01",
+    "chapter_title": "期中自检",
+    "lesson": "一、填空",
+    "type": "练习",
+    "page": 2,
+    "knowledge_points": [
+      "count-bundling-insertion",
+      "count-permutation"
+    ],
+    "difficulty": 2,
+    "stem": "2 名男生和 4 名女生排成一行，要求两名男生不能相邻，一共有 ______ 种符合要求的排法。",
+    "figure": null,
+    "answer": "$480$",
+    "solution": "先让 4 名女生排队：$A_{4}^{4}=24$，中间会出现 5 个空位（含两端）。\n\n再从 5 个空位里选 2 个让男生站进去：$A_{5}^{2}=5\\times4=20$。\n\n一共 $24\\times20=480$。",
+    "jojo": {
+      "answer": "480",
+      "status": "correct",
+      "note": ""
+    },
+    "tags": [
+      "第10题",
+      "期中自检",
+      "扫描页:2"
+    ]
+  },
+  {
+    "id": "g4c-mid-01-011",
+    "book": "g4c-mid",
+    "chapter": "01",
+    "chapter_title": "期中自检",
+    "lesson": "一、填空",
+    "type": "练习",
+    "page": 2,
+    "knowledge_points": [
+      "count-combination"
+    ],
+    "difficulty": 2,
+    "stem": "从 3 瓶不同的果汁、4 瓶不同的汽水、5 瓶不同的咖啡中，拿出 2 瓶不同类型的饮料，共有 ______ 种不同的选法。",
+    "figure": null,
+    "answer": "$47$",
+    "solution": "不同类型就是三类里挑两种搭配：\n\n- 果汁+汽水：$3\\times4=12$\n- 果汁+咖啡：$3\\times5=15$\n- 汽水+咖啡：$4\\times5=20$\n\n一共 $12+15+20=47$。",
+    "jojo": {
+      "answer": "47",
+      "status": "correct",
+      "note": ""
+    },
+    "tags": [
+      "第11题",
+      "期中自检",
+      "扫描页:2"
+    ]
+  },
+  {
+    "id": "g4c-mid-01-012",
+    "book": "g4c-mid",
+    "chapter": "01",
+    "chapter_title": "期中自检",
+    "lesson": "二、解答题",
+    "type": "练习",
+    "page": 2,
+    "knowledge_points": [
+      "app-meeting-chase"
+    ],
+    "difficulty": 2,
+    "stem": "小丽从家去学校，15 分钟后哥哥发现她忘记带水杯，就立刻骑车去追小丽。哥哥骑车的速度是小丽步行速度的 4 倍。哥哥出发后要用 ______ 分钟才能追上小丽。",
+    "figure": null,
+    "answer": "$5$",
+    "solution": "设小丽速度是 $v$，哥哥就是 $4v$，速度差是 $3v$。\n\n小丽先走了 15 分钟，领先路程是 $15v$。\n\n追上时间 $=\\dfrac{15v}{3v}=5$ 分钟。",
+    "jojo": {
+      "answer": "5",
+      "status": "correct",
+      "note": ""
+    },
+    "tags": [
+      "第12题",
+      "期中自检",
+      "扫描页:2"
+    ]
+  },
+  {
+    "id": "g4c-mid-01-013",
+    "book": "g4c-mid",
+    "chapter": "01",
+    "chapter_title": "期中自检",
+    "lesson": "三、附加题",
+    "type": "拓展",
+    "page": 2,
+    "knowledge_points": [
+      "count-group-dedup"
+    ],
+    "difficulty": 2,
+    "stem": "6 个人分成两队拔河，要求每个队都是 3 个人，一共有 ______ 种分队的方法。",
+    "figure": null,
+    "answer": "$10$",
+    "solution": "先从 6 人里选 3 人组成一队：$C_{6}^{3}=20$，剩下 3 人自动成另一队。\n\n但两队没有左右之分，「甲队/乙队」和「乙队/甲队」其实是同一种分法，要除以 2：\n\n$\\dfrac{C_{6}^{3}\\cdot C_{3}^{3}}{2}=10$。",
+    "jojo": {
+      "answer": "10",
+      "status": "correct",
+      "note": ""
+    },
+    "tags": [
+      "附加第1题",
+      "期中自检",
+      "扫描页:2"
+    ]
+  },
+  {
+    "id": "g4c-mid-01-014",
+    "book": "g4c-mid",
+    "chapter": "01",
+    "chapter_title": "期中自检",
+    "lesson": "三、附加题",
+    "type": "拓展",
+    "page": 2,
+    "knowledge_points": [
+      "app-segment-equation"
+    ],
+    "difficulty": 2,
+    "stem": "四年级的三个班分橙子，一班每人 4 个，二班每人 2 个，三班每人 3 个。已知二班与三班人数相同，二班的人数是一班的 2 倍，总共分出去 280 个橙子。那么这三个班一共有 ______ 人。",
+    "figure": null,
+    "answer": "$100$",
+    "solution": "设一班有 $x$ 人，则二班、三班各有 $2x$ 人。\n\n橙子总数：$4x+2\\cdot(2x)+3\\cdot(2x)=4x+4x+6x=14x=280$，所以 $x=20$。\n\n三个班一共 $x+2x+2x=5x=100$ 人。",
+    "jojo": {
+      "answer": "100",
+      "status": "correct",
+      "note": ""
+    },
+    "tags": [
+      "附加第2题",
+      "期中自检",
+      "扫描页:2"
+    ]
+  },
+  {
+    "id": "g4c-mid-01-015",
+    "book": "g4c-mid",
+    "chapter": "01",
+    "chapter_title": "期中自检",
+    "lesson": "三、附加题",
+    "type": "拓展",
+    "page": 2,
+    "knowledge_points": [
+      "app-meeting-chase"
+    ],
+    "difficulty": 3,
+    "stem": "甲、乙两辆汽车的速度分别为每小时 60 千米和 50 千米，两车同时从 A 城出发走同样的路到 B 城去。出发 6 小时后，甲车遇到了一辆迎面开来的摩托车，又过了 1 小时，乙车也遇到了这辆摩托车。那么这辆摩托车的速度是 ______ 千米/时。",
+    "figure": null,
+    "answer": "$10$",
+    "solution": "出发 6 小时时，甲比乙多走了 $(60-50)\\times6=60$ 千米，也就是甲遇到摩托车时，摩托车和乙之间还隔着 60 千米。\n\n再过 1 小时，乙和摩托车迎面相遇，两人合起来刚好走完这 60 千米：摩托车速度 $+50=60$，所以摩托车速度是 $10$ 千米/时。",
+    "jojo": {
+      "answer": "10",
+      "status": "correct",
+      "note": ""
+    },
+    "tags": [
+      "附加第3题",
+      "期中自检",
+      "扫描页:2"
+    ]
+  }
+]

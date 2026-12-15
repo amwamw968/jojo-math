@@ -183,5 +183,20 @@
     "id": "count-necklace-symmetry",
     "title": "翻转去重与对称图形计数（拓展）",
     "category": "计数"
+  },
+  {
+    "id": "app-twice-more-relation",
+    "title": "「两倍多几」关系式",
+    "category": "应用题"
+  },
+  {
+    "id": "app-segment-equation",
+    "title": "两种量混合的方程（路段/分物）",
+    "category": "应用题"
+  },
+  {
+    "id": "app-meeting-chase",
+    "title": "相遇与追及",
+    "category": "应用题"
   }
 ]

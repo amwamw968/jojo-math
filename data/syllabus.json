@@ -17,9 +17,18 @@
           "status": "已收录",
           "note": "课本、课后练习和每日一练第 1 周都是这一讲。",
           "sources": [
-            { "book": "gs4a", "chapter": "01" },
-            { "book": "gs4a-hw", "chapter": "01" },
-            { "book": "gs4a-dp", "chapter": "01" }
+            {
+              "book": "gs4a",
+              "chapter": "01"
+            },
+            {
+              "book": "gs4a-hw",
+              "chapter": "01"
+            },
+            {
+              "book": "gs4a-dp",
+              "chapter": "01"
+            }
           ],
           "knowledge_points": [
             "arith-mountain-sum",
@@ -44,8 +53,14 @@
           "status": "已收录",
           "note": "情景活动册印页 026–047，学习册印页 15–28。学习册页眉印着「爱学习 | 数学」，没有印班型。栏目是活动、试一试、任务、实践、我发现了、高能时刻，学习册是原理复现、自我巩固、能力落地、专属探索、课堂落实；印页接在已收录第 1 讲课本第 23 页、练习第 14 页之后，所以仍归在这一条高思（爱学习）课里。体系衔接图印着三春《搭配的智慧》在前、四秋《城市生态绿化》在后，那是课程顺序，不是知识点先修；两讲都没有录入，也没有编题。课堂落实第 1 题是上一讲的连加，不算这一讲的排列组合。环形排列和分组去重是附加活动里的拓展。没有新的变式引擎。",
           "sources": [
-            { "book": "gs4a", "chapter": "02" },
-            { "book": "gs4a-hw", "chapter": "02" }
+            {
+              "book": "gs4a",
+              "chapter": "02"
+            },
+            {
+              "book": "gs4a-hw",
+              "chapter": "02"
+            }
           ],
           "knowledge_points": [
             "count-perm-vs-comb",
@@ -88,8 +103,14 @@
           "status": "已收录",
           "note": "讲义和练习册都是这一讲。班型待确认。",
           "sources": [
-            { "book": "xes4a", "chapter": "01" },
-            { "book": "xes4a-hw", "chapter": "01" }
+            {
+              "book": "xes4a",
+              "chapter": "01"
+            },
+            {
+              "book": "xes4a-hw",
+              "chapter": "01"
+            }
           ],
           "knowledge_points": [
             "exp-definition",
@@ -118,7 +139,10 @@
           "status": "已收录",
           "note": "目前只录入练习册第 6、8 题；讲义未拍，中文课题名未知。",
           "sources": [
-            { "book": "xes4a-hw", "chapter": "07" }
+            {
+              "book": "xes4a-hw",
+              "chapter": "07"
+            }
           ],
           "knowledge_points": [
             "pigeon-worst-case",
@@ -157,6 +181,45 @@
           "note": "还没有可核对的讲次。",
           "sources": [],
           "knowledge_points": [],
+          "engines": []
+        }
+      ]
+    },
+    {
+      "id": "other-g4c-mid",
+      "title": "四年级 C+班 期中自检",
+      "publisher": "其他",
+      "grade": 4,
+      "term": "秋季",
+      "class_type": "C+",
+      "note": "2026-12 家长提交的期中自检卷（满分 120+30）。",
+      "lectures": [
+        {
+          "id": "other-g4c-mid-l01",
+          "number": 1,
+          "title": "期中自检",
+          "focus": "计算、计数、行程与方程综合",
+          "status": "已收录",
+          "note": "填空第 1–11 题、解答第 12 题、附加第 1–3 题。",
+          "sources": [
+            {
+              "book": "g4c-mid",
+              "chapter": "01"
+            }
+          ],
+          "knowledge_points": [
+            "arith-diff-of-squares",
+            "arith-mountain-sum",
+            "arith-double-mountain",
+            "count-permutation",
+            "count-combination",
+            "count-complement-counting",
+            "count-bundling-insertion",
+            "count-group-dedup",
+            "app-twice-more-relation",
+            "app-segment-equation",
+            "app-meeting-chase"
+          ],
           "engines": []
         }
       ]
