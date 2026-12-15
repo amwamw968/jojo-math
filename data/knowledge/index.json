@@ -208,5 +208,100 @@
     "id": "app-unit-total",
     "title": "归一归总综合问题",
     "category": "应用题"
+  },
+  {
+    "id": "app-excess-deficit",
+    "title": "盈亏问题",
+    "category": "应用题"
+  },
+  {
+    "id": "app-chicken-rabbit",
+    "title": "鸡兔同笼",
+    "category": "应用题"
+  },
+  {
+    "id": "app-scheduling",
+    "title": "统筹安排",
+    "category": "应用题"
+  },
+  {
+    "id": "app-work-rate",
+    "title": "工程与效率",
+    "category": "应用题"
+  },
+  {
+    "id": "app-fare-tier",
+    "title": "分段计费",
+    "category": "应用题"
+  },
+  {
+    "id": "app-average-balance",
+    "title": "平均数与盈亏平衡",
+    "category": "应用题"
+  },
+  {
+    "id": "app-backward",
+    "title": "倒推法",
+    "category": "应用题"
+  },
+  {
+    "id": "app-cow-eating",
+    "title": "牛吃草（动态盈亏）",
+    "category": "应用题"
+  },
+  {
+    "id": "app-sum-diff",
+    "title": "和差问题",
+    "category": "应用题"
+  },
+  {
+    "id": "num-table-pattern",
+    "title": "数表与蛇形规律",
+    "category": "计算"
+  },
+  {
+    "id": "num-cycle-stem-branch",
+    "title": "天干地支周期",
+    "category": "数论"
+  },
+  {
+    "id": "num-digit-count",
+    "title": "数位与页码计数",
+    "category": "计算"
+  },
+  {
+    "id": "num-cryptarithm",
+    "title": "数字谜与竖式还原",
+    "category": "计算"
+  },
+  {
+    "id": "num-period-sum",
+    "title": "周期数列求和",
+    "category": "计算"
+  },
+  {
+    "id": "num-smart-calc",
+    "title": "巧算与裂项",
+    "category": "计算"
+  },
+  {
+    "id": "geo-hollow-square",
+    "title": "空心方阵",
+    "category": "几何"
+  },
+  {
+    "id": "logic-magic-square",
+    "title": "幻方与数阵",
+    "category": "逻辑"
+  },
+  {
+    "id": "logic-flowchart",
+    "title": "流程图与迭代",
+    "category": "逻辑"
+  },
+  {
+    "id": "logic-calendar",
+    "title": "日期与星期",
+    "category": "逻辑"
   }
 ]
