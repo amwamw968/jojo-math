@@ -223,6 +223,35 @@
           "engines": []
         }
       ]
+    },
+    {
+      "id": "other-shot-20261209",
+      "title": "错题详情截图（2026-12-09，来源 App 未知）",
+      "publisher": "其他",
+      "grade": 4,
+      "term": null,
+      "class_type": null,
+      "note": "2026-12-15 家长提交的学习 App 错题详情截图，日期 2026-12-09。截图没有书名、出版社和讲次，不编造来源。",
+      "lectures": [
+        {
+          "id": "other-shot-20261209-l01",
+          "number": null,
+          "title": "错题详情截图（2026-12-09）",
+          "focus": "直线形植树问题反求",
+          "status": "已收录",
+          "note": "截图只有 1 道填空题，页面标记错 2 次。讲次编号未知。",
+          "sources": [
+            {
+              "book": "other-shot",
+              "chapter": "01"
+            }
+          ],
+          "knowledge_points": [
+            "app-tree-planting-reverse"
+          ],
+          "engines": []
+        }
+      ]
     }
   ]
 }
