@@ -198,5 +198,10 @@
     "id": "app-meeting-chase",
     "title": "相遇与追及",
     "category": "应用题"
+  },
+  {
+    "id": "app-tree-planting-reverse",
+    "title": "直线形植树问题反求",
+    "category": "应用题"
   }
 ]

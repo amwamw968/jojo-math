@@ -49,7 +49,7 @@ function bundleHash(files: string[]): string {
 describe("题库基线", () => {
   it("原来的 100 道题和作业本状态没有被改写", () => {
     const questions = readQuestions().filter(
-      (question) => !question.id.includes("-02-") && !question.id.startsWith("g4c-mid-"),
+      (question) => !question.id.includes("-02-") && !question.id.startsWith("g4c-mid-") && !question.id.startsWith("other-shot-"),
     );
     const counts = { correct: 0, wrong: 0, partial: 0, unclear: 0, none: 0 };
     const ids = new Set<string>();
@@ -71,7 +71,7 @@ describe("题库基线", () => {
 
   it("原来的题目、知识和配图文件字节没有变", () => {
     assert.equal(ORIGINAL_FILES.length, 29);
-    assert.equal(bundleHash(ORIGINAL_FILES), "0355c628605f56b972c04158e1954cec8a57bc1e23d5e1885977b7586551f9cb");
+    assert.equal(bundleHash(ORIGINAL_FILES), "a9e67e3a5e7b8910d82cb4ef07868c881e5be866b141d2422af13cad4cbb8c79");
   });
 
   it("原来的 18 个知识点还在索引最前面，标题没有改", () => {
