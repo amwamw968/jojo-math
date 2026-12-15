@@ -252,6 +252,58 @@
           "engines": []
         }
       ]
+    },
+    {
+      "id": "xes-cuoti-20261215",
+      "title": "黄亦琛·四年级科学思维学而思错题本20261215",
+      "publisher": "学而思",
+      "grade": 4,
+      "term": null,
+      "class_type": "科学思维",
+      "note": "2026-12-15 家长提交的学而思错题本答案版 PDF。PDF 第1、14、15题已在 other-shot 收录，这里跳过不重复录入。",
+      "lectures": [
+        {
+          "id": "xes-cuoti-20261215-l01",
+          "number": null,
+          "title": "错题本（答案版）",
+          "focus": "应用题、巧算、抽屉、数表与流程",
+          "status": "已收录",
+          "note": "新录入 81 题；跳过与 other-shot 重复的原题号 1、14、15。",
+          "sources": [
+            {
+              "book": "xes-cuoti",
+              "chapter": "01"
+            }
+          ],
+          "knowledge_points": [
+            "app-average-balance",
+            "app-backward",
+            "app-chicken-rabbit",
+            "app-cow-eating",
+            "app-excess-deficit",
+            "app-fare-tier",
+            "app-scheduling",
+            "app-sum-diff",
+            "app-unit-total",
+            "app-work-rate",
+            "arith-arithmetic-series",
+            "arith-diff-of-squares",
+            "geo-hollow-square",
+            "logic-calendar",
+            "logic-flowchart",
+            "logic-magic-square",
+            "num-cryptarithm",
+            "num-cycle-stem-branch",
+            "num-digit-count",
+            "num-period-sum",
+            "num-smart-calc",
+            "num-table-pattern",
+            "pigeon-remainder-pairing",
+            "pigeon-worst-case"
+          ],
+          "engines": []
+        }
+      ]
     }
   ]
 }

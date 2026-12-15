@@ -1,0 +1,2270 @@
+[
+  {
+    "id": "xes-cuoti-01-002",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 1,
+    "knowledge_points": [
+      "num-table-pattern"
+    ],
+    "difficulty": 3,
+    "stem": "从 $1$ 开始的自然数按如图所示的规则排列（每行 $8$ 个数），并用一个长方形框出九个数，这九个数的和可能是（ ）。\n\nA. $1986$\nB. $1997$\nC. $2142$\nD. $2160$",
+    "figure": "figures/xes-cuoti/xes-cuoti-01-002.png",
+    "answer": "$C$",
+    "solution": "框住的九个数排成 $3\\times 3$，中间那个数是平均数，所以九个数的和 $=9\\times$ 中心数。\n\n逐个看选项：\n- $1986\\div 9$ 不是整数；\n- $1997\\div 9$ 不是整数；\n- $2142\\div 9=238$。$238$ 在每行 $8$ 个数的表里：$238\\div 8=29$ 余 $6$，是第 $30$ 行第 $6$ 个数，左右上下都还有格子，框得住；\n- $2160\\div 9=240$，$240\\div 8=30$，正好是一行的最后一个，右边没有数，框不住。\n\n所以选 $C$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:2",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-003",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 2,
+    "knowledge_points": [
+      "num-table-pattern"
+    ],
+    "difficulty": 3,
+    "stem": "将大于 $0$ 的偶数 $2,4,6,8,10,\\cdots$ 按下表排成 $5$ 列（呈蛇形：$B\\to C\\to D\\to E$，再 $D\\to C\\to B\\to A$，循环），那么 $2024$ 出现在哪一列？\n\nA. A列　B. B列　C. C列　D. D列　E. E列",
+    "figure": "figures/xes-cuoti/xes-cuoti-01-003.png",
+    "answer": "$E$",
+    "solution": "$2024$ 是第 $2024\\div 2=1012$ 个偶数。每两行一组共 $8$ 个数，列的顺序是 $B,C,D,E,D,C,B,A$。\n\n$1012\\div 8=126$ 组余 $4$，余 $4$ 对应 $E$ 列。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:3",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-004",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 3,
+    "knowledge_points": [
+      "num-cycle-stem-branch"
+    ],
+    "difficulty": 4,
+    "stem": "天干地支纪年：天干甲乙丙丁戊己庚辛壬癸共 $10$ 个，地支子丑寅卯辰巳午未申酉戌亥共 $12$ 个，按固定顺序相配，$60$ 年一循环。已知公元 $1900$ 年是庚子年。请推算：$2000$ 年是 ______ 年，$2026$ 年是 ______ 年；从 $2026$ 年开始算，下一个甲子年是公历 ______ 年；下一个戊酉年是公历 ______ 年（不存在就填“不存在”）。",
+    "figure": null,
+    "answer": "庚辰；丙午；$2044$；不存在",
+    "solution": "$1900$ 年庚子。到 $2026$ 经过 $126$ 年，$126=2\\times 60+6$，从庚子再走 $6$ 步，天干到丙、地支到午，所以 $2026$ 是丙午年。\n\n$2000$ 比 $2026$ 早 $26$ 年：$26\\div 10$ 余 $6$，天干从丙往回 $6$ 个是庚；$26\\div 12$ 余 $2$，地支从午往回 $2$ 个是辰，所以 $2000$ 是庚辰年。\n\n$2024$ 是甲辰年。以后天干为甲的有 $2034,2044,\\cdots$，地支为子的有 $2032,2044,\\cdots$，下一个甲子年是 $2044$。\n\n天干地支搭配要奇偶相同，戊（阳）配不上酉（阴），所以戊酉年不存在。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:4",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-005",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 3,
+    "knowledge_points": [
+      "num-cycle-stem-branch"
+    ],
+    "difficulty": 2,
+    "stem": "天干地支纪年。例如：$2024$ 年是甲辰年，$2025$ 年是乙巳年，$2026$ 年是丙午年……，那么下一个甲辰年是 ______ 年。",
+    "figure": null,
+    "answer": "$2084$",
+    "solution": "天干 $10$ 年一循环，地支 $12$ 年一循环，同一对干支要 $60$ 年才再相遇。$2024+60=2084$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:5",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-006",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 4,
+    "knowledge_points": [
+      "app-work-rate"
+    ],
+    "difficulty": 2,
+    "stem": "一列火车长 $180$ 米，以每小时 $60$ 千米的速度通过一座铁桥，用了 $1$ 分钟。这座铁桥全长 ______ 米。",
+    "figure": null,
+    "answer": "$820$",
+    "solution": "$1$ 分钟火车走了 $60\\div 60=1$ 千米 $=1000$ 米。过桥时要走“桥长+车长”，所以桥长 $=1000-180=820$ 米。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:6",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-007",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 4,
+    "knowledge_points": [
+      "num-cryptarithm"
+    ],
+    "difficulty": 3,
+    "stem": "一个四位数 $\\overline{2abc}$ 扩大 $3$ 倍后变成 $\\overline{abc8}$。这个四位数是 ______。",
+    "figure": null,
+    "answer": "$2856$",
+    "solution": "设这个数是 $\\overline{2abc}$，则 $3\\times\\overline{2abc}=\\overline{abc8}$。\n\n从个位起：$3c$ 的个位是 $8$，所以 $c=6$（进 $1$）。\n十位：$3b+1$ 的个位是 $6$，所以 $3b$ 个位是 $5$，$b=5$（进 $1$）。\n百位：$3a+1$ 的个位是 $5$，所以 $3a$ 个位是 $4$，$a=8$（进 $2$）。\n千位：$3\\times 2+2=8$，正好是结果的千位。\n\n所以这个数是 $2856$。验算：$2856\\times 3=8568$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:7",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-008",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 4,
+    "knowledge_points": [
+      "num-cryptarithm"
+    ],
+    "difficulty": 3,
+    "stem": "不同汉字代表不同数字。$\\overline{扬帆起航}+\\overline{学而思}=2018$。$\\overline{扬帆起航}$ 最大可能是 ______。",
+    "figure": null,
+    "answer": "$1768$",
+    "solution": "$\\overline{扬帆起航}$ 是四位数，$\\overline{学而思}$ 是三位数，两数之和 $2018$，要让四位数尽量大，就要让三位数尽量小。\n\n三位数最小且数字都不与四位数重复、也不为前导 $0$：$2018-1768=250$，数字 $1,7,6,8,2,5,0$ 互不重复。所以最大是 $1768$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:8",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-009",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 5,
+    "knowledge_points": [
+      "app-unit-total"
+    ],
+    "difficulty": 2,
+    "stem": "已知 $6$ 个人 $8$ 小时可以收获 $5$ 车芒果，请问 $3$ 个人收获 $10$ 车芒果需要多长时间？\n\nA. $16$ 小时　B. $24$ 小时　C. $32$ 小时　D. $36$ 小时　E. $64$ 小时",
+    "figure": null,
+    "answer": "$C$",
+    "solution": "$1$ 个人 $1$ 小时收获 $\\dfrac{5}{6\\times 8}=\\dfrac{5}{48}$ 车。\n$3$ 个人 $t$ 小时收获 $10$ 车：$3t\\times\\dfrac{5}{48}=10$，$t=32$。选 $C$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:9",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-010",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 5,
+    "knowledge_points": [
+      "logic-flowchart"
+    ],
+    "difficulty": 3,
+    "stem": "根据流程图：输入整数 $n$，设 $x=2$，$y=n-x$；若 $x$ 不是质数或 $y$ 不是质数，就把 $x$ 加 $1$ 再试；两个都是质数就输出 $y$。输入 $n=128$，输出 $y$ 是 ______。",
+    "figure": "figures/xes-cuoti/xes-cuoti-01-010.png",
+    "answer": "$109$",
+    "solution": "要找最小的质数 $x\\ge 2$，使得 $128-x$ 也是质数。\n\n依次试：$x=2,3,5,7,11,13,17$ 时，$y$ 都不是质数；到 $x=19$，$y=109$，两个都是质数。所以输出 $109$。\n\n（PDF 印的答案是 $101$，但 $128-101=27$ 不是质数，按流程图应输出 $109$。）",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:10",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-011",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 5,
+    "knowledge_points": [
+      "logic-flowchart"
+    ],
+    "difficulty": 3,
+    "stem": "$2026$ 年做考拉兹序列测试：初始 $N=2026$。若 $N$ 为偶数则 $N=N\\div 2$；若 $N$ 为奇数则 $N=3N+1$。从初始数开始，到第一次出现个位数字为 $1$ 时，一共经过 ______ 步。",
+    "figure": null,
+    "answer": "$20$",
+    "solution": "一步一步算：\n$2026\\to 1013\\to 3040\\to 1520\\to 760\\to 380\\to 190\\to 95\\to 286\\to 143\\to 430\\to 215\\to 646\\to 323\\to 970\\to 485\\to 1456\\to 728\\to 364\\to 182\\to 91$。\n第 $20$ 步得到 $91$，个位第一次变成 $1$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:11",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-012",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 6,
+    "knowledge_points": [
+      "logic-flowchart"
+    ],
+    "difficulty": 2,
+    "stem": "按流程图计算：若 $x$ 为奇数则做 $x+1$，若 $x$ 为偶数则做 $x\\div 2$，再把结果送回继续。一开始输入 $6$，第 $1$ 次结果是 $3$，第 $2$ 次是 $4$……第 $100$ 次结果是 ______。",
+    "figure": "figures/xes-cuoti/xes-cuoti-01-012.png",
+    "answer": "$1$",
+    "solution": "$6\\to 3\\to 4\\to 2\\to 1\\to 2\\to 1\\to\\cdots$。从第 $3$ 次起在 $2,1$ 之间循环。\n第 $100$ 次：先去掉前 $2$ 次，剩下 $98$ 次，$98$ 是偶数，对应循环里的 $1$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:12",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-013",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 7,
+    "knowledge_points": [
+      "app-chicken-rabbit"
+    ],
+    "difficulty": 2,
+    "stem": "鸡兔同笼：兔比鸡多 $12$ 只，共有脚 $228$ 只。鸡有 ______ 只，兔有 ______ 只。",
+    "figure": null,
+    "answer": "$30$；$42$",
+    "solution": "先去掉多出来的 $12$ 只兔的脚：$228-12\\times 4=180$。这时鸡兔一样多，每组一鸡一兔共 $6$ 只脚，$180\\div 6=30$，所以鸡 $30$ 只，兔 $30+12=42$ 只。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:13",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-016",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 8,
+    "knowledge_points": [
+      "app-chicken-rabbit"
+    ],
+    "difficulty": 2,
+    "stem": "停车场里汽车有 $4$ 个轮，自行车有 $2$ 个轮。自行车比汽车多 $15$ 辆，共有 $96$ 个轮。汽车有 ______ 辆，自行车有 ______ 辆。",
+    "figure": null,
+    "answer": "$11$；$26$",
+    "solution": "先去掉多出的 $15$ 辆自行车的轮：$96-15\\times 2=66$。这时汽车和自行车一样多，每组一轮汽一轮自共 $6$ 个轮，$66\\div 6=11$。汽车 $11$ 辆，自行车 $11+15=26$ 辆。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:16",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-017",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 9,
+    "knowledge_points": [
+      "app-chicken-rabbit"
+    ],
+    "difficulty": 3,
+    "stem": "癞蛤蟆和天鹅一起研究鸡兔同笼。天鹅比癞蛤蟆多 $15$ 只。天鹅有 $2$ 条腿，癞蛤蟆有 $4$ 条腿，癞蛤蟆的腿总数比天鹅的腿总数多 $36$。癞蛤蟆和天鹅一共有 ______ 只。",
+    "figure": null,
+    "answer": "$81$",
+    "solution": "再“请来” $15$ 只癞蛤蟆，使两者只数相等，腿的差变成 $36+15\\times 4=96$。每组一癞一天，腿差 $2$，组数 $96\\div 2=48$。天鹅 $48$ 只，癞蛤蟆 $48-15=33$ 只，一共 $81$ 只。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:17",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-018",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 9,
+    "knowledge_points": [
+      "app-chicken-rabbit"
+    ],
+    "difficulty": 2,
+    "stem": "鸡兔同笼。鸡比兔多 $14$ 只，共有脚 $136$ 只。鸡有 ______ 只，兔有 ______ 只。",
+    "figure": null,
+    "answer": "$32$；$18$",
+    "solution": "先去掉多出的 $14$ 只鸡的脚：$136-14\\times 2=108$。这时一样多，每组 $6$ 只脚，$108\\div 6=18$。兔 $18$ 只，鸡 $18+14=32$ 只。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:18",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-019",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 10,
+    "knowledge_points": [
+      "num-digit-count"
+    ],
+    "difficulty": 3,
+    "stem": "从 $1$ 到 $2025$ 这些数中，数字 $1$ 一共要写 ______ 次。",
+    "figure": null,
+    "answer": "$1613$",
+    "solution": "分段数：\n- $1\\sim 999$：把 $000\\sim 999$ 看成 $1000$ 个三位数，每个数位上 $1$ 出现 $100$ 次，共 $300$ 次（含前导零不影响 $1$ 的计数在 $1\\sim 999$ 中也是 $300$）。\n- $1000\\sim 1999$：千位全是 $1$，共 $1000$ 次；后三位又是 $300$ 次，共 $1300$ 次。\n- $2000\\sim 2025$：个位或十位为 $1$ 的有 $2001,2010\\!\\sim\\!2019,2021$，共 $13$ 次。\n合计 $300+1300+13=1613$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:19",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-020",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 10,
+    "knowledge_points": [
+      "num-digit-count"
+    ],
+    "difficulty": 3,
+    "stem": "$1$ 到 $1000$ 这些自然数中，含有数字 $9$ 的数有 ______ 个。",
+    "figure": null,
+    "answer": "$271$",
+    "solution": "$1\\sim 99$ 含 $9$：$10+10-1=19$ 个。\n$100\\sim 899$：每个百段同样有 $19$ 个，共 $8$ 段，$19\\times 8=152$。\n$900\\sim 999$：整百都含 $9$，共 $100$ 个。\n合计 $19+152+100=271$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:20",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-021",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 10,
+    "knowledge_points": [
+      "num-digit-count"
+    ],
+    "difficulty": 3,
+    "stem": "一本书在编页码时一共用了 $119$ 个数字。（1）这本书有 ______ 页；（2）数字 $6$ 一共出现 ______ 次。",
+    "figure": null,
+    "answer": "$64$；$11$",
+    "solution": "（1）$1\\sim 9$ 用 $9$ 个数字，剩下 $119-9=110$ 个数字都是两位数页码，$110\\div 2=55$ 页，总页数 $9+55=64$。\n（2）个位是 $6$：$6,16,26,36,46,56$ 共 $6$ 次；十位是 $6$：$60\\sim 64$ 共 $5$ 次。一共 $11$ 次。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:21",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-022",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 11,
+    "knowledge_points": [
+      "num-digit-count"
+    ],
+    "difficulty": 4,
+    "stem": "某书上下两册页码共用了 $687$ 个数字，上册比下册多 $5$ 页。上册有 ______ 页。",
+    "figure": null,
+    "answer": "$153$",
+    "solution": "多出来的 $5$ 页按三位数算，多用约 $15$ 个数字。上册用的数字：$(687-15)\\div 2+15=351$。\n$1\\sim 9$ 用 $9$，$10\\sim 99$ 用 $180$，剩下 $351-189=162$ 个数字是三位数页，$162\\div 3=54$ 页，所以上册到 $99+54=153$ 页。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:22",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-023",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 11,
+    "knowledge_points": [
+      "app-chicken-rabbit"
+    ],
+    "difficulty": 3,
+    "stem": "运送 $1000$ 个玻璃杯：每安全送达 $1$ 个得 $3$ 分钱，每打碎 $1$ 个不但不得钱还要赔 $5$ 分钱。最后得了 $260$ 元。打碎了 ______ 个。",
+    "figure": null,
+    "answer": "$50$",
+    "solution": "$260$ 元 $=2600$ 分。若全安全送达得 $1000\\times 3=3000$ 分，差了 $400$ 分。打碎 $1$ 个比安全送达少得 $3+5=8$ 分，所以打碎 $400\\div 8=50$ 个。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:23",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-024",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 11,
+    "knowledge_points": [
+      "app-chicken-rabbit"
+    ],
+    "difficulty": 3,
+    "stem": "甲乙相距 $30$ 米相对站立，猜拳 $10$ 轮：赢的前进 $8$ 米、输的后退 $5$ 米，平局双方各前进 $1$ 米。$10$ 轮后相距 $7$ 米。平局有 ______ 轮。",
+    "figure": null,
+    "answer": "$7$",
+    "solution": "有胜负时双方靠近 $8-5=3$ 米；平局靠近 $1+1=2$ 米。一共靠近 $30-7=23$ 米。\n若 $10$ 轮都有胜负，靠近 $30$ 米，多算了 $7$ 米；每把一场胜负改成平局少靠近 $1$ 米，所以平局 $7$ 轮。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:24",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-025",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 12,
+    "knowledge_points": [
+      "geo-hollow-square"
+    ],
+    "difficulty": 2,
+    "stem": "皮皮用棋子摆两层空心方阵，最外层每边 $10$ 枚。一共用了 ______ 枚棋子。",
+    "figure": null,
+    "answer": "$64$",
+    "solution": "最外层：$10\\times 4-4=36$ 枚。里一层每边少 $2$，枚数少 $8$，是 $28$ 枚。一共 $36+28=64$ 枚。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:25",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-026",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 12,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 2,
+    "stem": "计算：$99999\\times 21+33333\\times 39=$ ______。",
+    "figure": null,
+    "answer": "$3399966$",
+    "solution": "$33333\\times 39=33333\\times 3\\times 13=99999\\times 13$。\n原式 $=99999\\times(21+13)=99999\\times 34=(100000-1)\\times 34=3400000-34=3399966$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:26",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-027",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 12,
+    "knowledge_points": [
+      "app-scheduling"
+    ],
+    "difficulty": 2,
+    "stem": "皮皮上午要做：$4$ 件事——洗衣服 $20$ 分钟、洗碗 $8$ 分钟、拖地 $7$ 分钟、晾衣服 $5$ 分钟。最少需要 ______ 分钟全部做完。",
+    "figure": null,
+    "answer": "$25$",
+    "solution": "洗衣机洗衣服时人可以去做别的事。洗衣服 $20$ 分钟里足够洗碗 $8$ 分钟加拖地 $7$ 分钟。洗完后再晾衣服 $5$ 分钟。最少 $20+5=25$ 分钟。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:27",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-028",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 12,
+    "knowledge_points": [
+      "app-scheduling"
+    ],
+    "difficulty": 3,
+    "stem": "老师要和三位家长谈话：A $20$ 分钟、B $35$ 分钟、C $15$ 分钟。怎样安排，三位家长花费的总时间最少？最少总时间是 ______ 分钟。",
+    "figure": null,
+    "answer": "$120$",
+    "solution": "让谈话短的先谈，减少别人的等待。顺序 C→A→B：\nC 花 $15$；A 等 $15$ 再谈 $20$，共 $35$；B 等 $15+20$ 再谈 $35$，共 $70$。总和 $15+35+70=120$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:28",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-029",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 13,
+    "knowledge_points": [
+      "logic-magic-square"
+    ],
+    "difficulty": 3,
+    "stem": "下表中 $4$ 种图形代表 $0\\sim 9$ 中四个不同数字。周围的数是该行 $4$ 个数之和。三角代表的数是 ______。",
+    "figure": "figures/xes-cuoti/xes-cuoti-01-029.png",
+    "answer": "$1$",
+    "solution": "第一行：圆 $+3\\times$ 方 $=4$，只能圆 $=4$、方 $=0$。\n第二行：$0+4+0+$ 星 $=12$，星 $=8$。\n第三行：$8+8+4+$ 三角 $=21$，三角 $=1$。\n第四行验算：$1+0+4+8=13$，正确。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:29",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-030",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 13,
+    "knowledge_points": [
+      "app-excess-deficit"
+    ],
+    "difficulty": 3,
+    "stem": "小安一家包粽子：如果每人包 $7$ 个，则少了 $3$ 个粽子；如果其中 $3$ 人每人包 $6$ 个，其余每人包 $9$ 个，则刚好包完。一家有 ______ 人，一共要包 ______ 个。",
+    "figure": null,
+    "answer": "$3$；$18$",
+    "solution": "设有 $x$ 人，粽子总数为 $7x-3$（每人 $7$ 个会少 $3$ 个）。\n又有 $3\\times 6+9(x-3)=9x-9$。\n$7x-3=9x-9\\Rightarrow 2x=6\\Rightarrow x=3$，总数 $7\\times 3-3=18$。\n验算：$3$ 人各包 $6$ 共 $18$，其余 $0$ 人，刚好。\n\n（PDF 印成 $6$ 人和 $45$ 个，那是把“少了 $3$ 个”当成 $7x+3$ 了；按中文“少了”的通常含义，应取 $3$ 人、$18$ 个。）",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:30",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-031",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 14,
+    "knowledge_points": [
+      "app-fare-tier"
+    ],
+    "difficulty": 4,
+    "stem": "某市出租车：不超过 $3$ 千米收 $12$ 元；$3$ 到 $15$ 千米每千米 $2.5$ 元；超过 $15$ 千米每千米 $3.5$ 元。（1）走 $10$ 千米应付 ______ 元；（2）付了 $49$ 元，走了 ______ 千米；（3）平均每千米恰好 $3$ 元，可能走了 ______ 千米（只按整千米算）。\nA. $9$　B. $15$　C. $21$　D. $27$",
+    "figure": null,
+    "answer": "（1）$29.5$；（2）$17$；（3）$A,C$",
+    "solution": "（1）$12+(10-3)\\times 2.5=29.5$。\n（2）前 $15$ 千米：$12+12\\times 2.5=42$ 元，剩下 $7$ 元，$7\\div 3.5=2$ 千米，共 $17$ 千米。\n（3）$9$ 千米：$12+6\\times 2.5=27$，$27\\div 9=3$；$21$ 千米：$42+6\\times 3.5=63$，$63\\div 21=3$。选 $A,C$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:31",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-032",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 15,
+    "knowledge_points": [
+      "geo-hollow-square"
+    ],
+    "difficulty": 3,
+    "stem": "$120$ 盆菊花摆成三层空心方阵。最外层每边有 ______ 盆。",
+    "figure": null,
+    "answer": "$13$",
+    "solution": "相邻两层盆数相差 $8$。三层共 $120$，中间一层是平均数 $40$，最外层 $40+8=48$。\n每边盆数 $=48\\div 4+1=13$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:32",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-033",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 15,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 2,
+    "stem": "$6$ 位老师带 $195$ 名同学去参观，车票每人 $43$ 元。估算准备 $8000$ 元够吗？\nA. 不够　B. 够　C. 无法估算",
+    "figure": null,
+    "answer": "$A$",
+    "solution": "一共 $201$ 人。把人数估成 $200$、票价估成 $40$，得 $8000$。两个都往小估，实际一定大于 $8000$，所以不够。选 $A$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:33",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-034",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 16,
+    "knowledge_points": [
+      "app-work-rate"
+    ],
+    "difficulty": 3,
+    "stem": "甲乙两地种树，甲地比乙地多种 $10$ 棵。甲每小时 $20$ 棵、乙每小时 $22$ 棵、丙每小时 $15$ 棵。甲种甲地、乙种乙地，丙先帮甲再帮乙，恰好 $10$ 小时同时完成。丙帮甲 ______ 小时。",
+    "figure": null,
+    "answer": "$6$",
+    "solution": "设丙帮甲 $x$ 小时，则帮乙 $10-x$ 小时。\n甲地：$200+15x$；乙地：$220+15(10-x)$。\n$(200+15x)-(370-15x)=10\\Rightarrow 30x=180\\Rightarrow x=6$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:34",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-035",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 16,
+    "knowledge_points": [
+      "app-sum-diff"
+    ],
+    "difficulty": 2,
+    "stem": "妈妈买鞋、裤、衣共花 $320$ 元。裤比鞋贵 $12$ 元，衣比鞋和裤的总价还多 $56$ 元。鞋多少元？",
+    "figure": null,
+    "answer": "$60$",
+    "solution": "鞋+裤看作一份，衣比这份多 $56$，两份加起来等于 $320-56=264$，一份 $132$。\n鞋、裤相差 $12$，鞋是 $(132-12)\\div 2=60$ 元。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:35",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-036",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 17,
+    "knowledge_points": [
+      "app-work-rate"
+    ],
+    "difficulty": 2,
+    "stem": "一项工程，$30$ 人 $15$ 天完成。做了 $4$ 天后增加 $3$ 人，每人效率相同。这样一共 ______ 天完成。",
+    "figure": null,
+    "answer": "$14$",
+    "solution": "总量 $30\\times 15=450$。前 $4$ 天做了 $120$，剩 $330$。现在 $33$ 人，$330\\div 33=10$ 天。总共 $4+10=14$ 天。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:36",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-037",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 17,
+    "knowledge_points": [
+      "app-work-rate"
+    ],
+    "difficulty": 1,
+    "stem": "张师傅加工零件，原计划每天 $20$ 个、$30$ 天完成，实际提前 $6$ 天完成。实际每天加工 ______ 个。",
+    "figure": null,
+    "answer": "$25$",
+    "solution": "总量 $20\\times 30=600$。实际 $24$ 天，$600\\div 24=25$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:37",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-038",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 18,
+    "knowledge_points": [
+      "app-fare-tier"
+    ],
+    "difficulty": 3,
+    "stem": "图中为某停车场停车时间与停车费的关系：横轴是时间（小时），纵轴是费用（元）。折线从 $(0,5)$ 水平到 $(1,5)$，再斜向上经过 $(3,11)$。李叔叔缴费 $5$ 元，他最多停了 ______ 小时；如果停车 $5$ 小时需缴费 ______ 元。",
+    "figure": null,
+    "answer": "$1$；$17$",
+    "solution": "图上前 $1$ 小时都是 $5$ 元，所以付 $5$ 元最多停 $1$ 小时。\n$1$ 小时后到 $3$ 小时费用到 $11$ 元，每小时加 $(11-5)\\div 2=3$ 元。停 $5$ 小时：$5+(5-1)\\times 3=17$ 元。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:38",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-039",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 18,
+    "knowledge_points": [
+      "app-chicken-rabbit"
+    ],
+    "difficulty": 3,
+    "stem": "鸡兔共 $310$ 只，鸡脚总数是兔脚总数的 $2$ 倍。鸡有 ______ 只。",
+    "figure": null,
+    "answer": "$248$",
+    "solution": "$4$ 只鸡的脚数正好是 $1$ 只兔脚数的 $2$ 倍。把 $4$ 鸡 $1$ 兔看作一组共 $5$ 只，$310\\div 5=62$ 组，鸡有 $62\\times 4=248$ 只。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:39",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-040",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 18,
+    "knowledge_points": [
+      "app-average-balance"
+    ],
+    "difficulty": 1,
+    "stem": "$10$ 杯苹果汁（$22$ 元/杯）和 $15$ 杯桃汁（$12$ 元/杯）混合出售。混合汁每杯 ______ 元。",
+    "figure": null,
+    "answer": "$16$",
+    "solution": "总价 $22\\times 10+12\\times 15=400$，总杯数 $25$，$400\\div 25=16$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:40",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-041",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 19,
+    "knowledge_points": [
+      "app-scheduling"
+    ],
+    "difficulty": 2,
+    "stem": "皮皮上学前要做：整理床铺 $3$ 分钟、洗漱 $4$ 分钟、微波炉热早餐 $9$ 分钟、收拾书包 $3$ 分钟、吃早餐 $9$ 分钟。最少需要 ______ 分钟。",
+    "figure": null,
+    "answer": "$19$",
+    "solution": "微波炉可以自己转，这 $9$ 分钟里人可以做别的事。床铺、洗漱、书包一共要 $3+4+3=10$ 分钟，比 $9$ 分钟多 $1$ 分钟，所以还要再单独花 $1$ 分钟。热好后再吃 $9$ 分钟。最少 $9+1+9=19$ 分钟。\n\n（PDF 印的答案是 $18$，那是把 $10$ 分钟的事硬塞进 $9$ 分钟里了；一个人不能同时做两件事，应按 $19$。）",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:41",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-042",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 19,
+    "knowledge_points": [
+      "app-sum-diff"
+    ],
+    "difficulty": 4,
+    "stem": "两堆棋子：从第一堆拿 $34$ 个放到第二堆，第二堆变成第一堆的 $4$ 倍；从第二堆拿 $36$ 个放到第一堆，第一堆变成第二堆的 $2$ 倍。原来第一堆有 ______ 个。",
+    "figure": null,
+    "answer": "$64$",
+    "solution": "设原来第一堆 $x$ 个。第一次后第一堆 $x-34$，第二堆是它的 $4$ 倍，所以原来第二堆是 $4(x-34)-34$。\n第二次：$x+36=2\\bigl(4(x-34)-34-36\\bigr)$，解得 $x=64$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:42",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-043",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 20,
+    "knowledge_points": [
+      "app-backward"
+    ],
+    "difficulty": 4,
+    "stem": "A、B、C 三桶油。第一次从 A 倒入 B、C，使 B、C 都变成原来的 $2$ 倍；第二次从 B 倒入 C、A，使 C、A 都变成倒之前的 $2$ 倍；第三次从 C 倒入 A、B，使 A、B 都变成倒之前的 $2$ 倍。最后每桶都是 $16$ 千克。原来 A、B、C 各有 ______、______、______ 千克。",
+    "figure": null,
+    "answer": "$26$；$14$；$8$",
+    "solution": "总量一直是 $48$ 千克。倒着推：\n第三次前：A、B 各 $8$，C 是 $32$。\n第二次前：A $4$，C $16$，B $28$。\n第一次前：B $14$，C $8$，A $26$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:43",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-044",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 21,
+    "knowledge_points": [
+      "app-average-balance"
+    ],
+    "difficulty": 2,
+    "stem": "全班平均分 $85$。女生 $20$ 人平均 $87$，男生平均 $82.5$。男生有 ______ 人。",
+    "figure": null,
+    "answer": "$16$",
+    "solution": "女生每人高出平均 $2$ 分，共高出 $40$ 分；男生每人低 $2.5$ 分。男生人数 $40\\div 2.5=16$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:44",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-045",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 21,
+    "knowledge_points": [
+      "logic-calendar"
+    ],
+    "difficulty": 3,
+    "stem": "已知 $2000$ 年 $7$ 月 $1$ 日是星期六。$2010$ 年 $12$ 月 $20$ 日是星期几？\nA. 一　B. 二　C. 三　D. 四　E. 五　F. 六　G. 日",
+    "figure": null,
+    "answer": "$A$",
+    "solution": "$2000$ 年 $7$ 月 $1$ 日到 $2010$ 年 $7$ 月 $1$ 日经过 $10$ 年，中间有闰日 $2004$、$2008$ 共多 $2$ 天，$3652\\div 7$ 余 $5$，从星期六再数 $5$ 天到星期四。\n再从 $7$ 月 $1$ 日到 $12$ 月 $20$ 日共 $172$ 天，$172\\div 7$ 余 $4$，从星期四再数 $4$ 天到星期一。选 $A$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:45",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-046",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 22,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 4,
+    "stem": "用 $0\\sim 5$ 这六个数字，每个用一次，组成两个三位数。这两个数乘积的最大值是 ______，最小值是 ______。",
+    "figure": null,
+    "answer": "$224120$；$24440$",
+    "solution": "积要大：百位尽量大且两数接近，取 $520\\times 431=224120$。\n积要小：一个数尽量小（百位 $1$，并带 $0$），取 $104\\times 235=24440$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:46",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-047",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 22,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 3,
+    "stem": "前五名总分 $485$，第一名 $100$ 分，其余整数且互不相同。第五名最高可能 ______ 分。",
+    "figure": null,
+    "answer": "$94$",
+    "solution": "其余四人共 $385$ 分，都小于 $100$ 且互不相同。要让最低的尽量高，分数尽量靠近：$99,97,95,94$ 之和 $385$，所以第五名最高 $94$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:47",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-048",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 22,
+    "knowledge_points": [
+      "pigeon-worst-case"
+    ],
+    "difficulty": 2,
+    "stem": "用红、白旗发信号：可举 $1$ 面，或先后举 $2$ 面；不举手不算信号。共发了 $13$ 次信号，至少有 ______ 次信号完全相同。",
+    "figure": null,
+    "answer": "$3$",
+    "solution": "一种旗：$2$ 种；两种旗先后：$2\\times 2=4$ 种，一共 $6$ 种信号。\n$13=6\\times 2+1$，最倒霉每种先出现 $2$ 次，第 $13$ 次必然让某一种到 $3$ 次。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:48",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-049",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 23,
+    "knowledge_points": [
+      "num-period-sum"
+    ],
+    "difficulty": 3,
+    "stem": "数列：$2,0,2,6,1,3,\\dots$，从第 $7$ 项起每一项是它前面所有数之和的个位数字。前 $2026$ 项的和是 ______。",
+    "figure": null,
+    "answer": "$10114$",
+    "solution": "前 $6$ 项和 $14$，第 $7$ 项起出现周期 $4,8,6,2$，周期和 $20$。\n后面还有 $2020$ 项，$2020\\div 4=505$ 个周期。总和 $14+505\\times 20=10114$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:49",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-050",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 23,
+    "knowledge_points": [
+      "arith-arithmetic-series"
+    ],
+    "difficulty": 1,
+    "stem": "计算：$1+2+\\cdots+49+50+50+49+\\cdots+2+1=$ ______。",
+    "figure": null,
+    "answer": "$2550$",
+    "solution": "这是两份 $1$ 到 $50$ 的和：$2\\times\\dfrac{(1+50)\\times 50}{2}=2550$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:50",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-051",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 24,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 2,
+    "stem": "$7007007007007=$ ______ $\\times$ ______。（ ）\nA. $7;1001001001$\nB. $7;1001001001001$\nC. $700;1001001001$\nD. $700;1001001001001$",
+    "figure": null,
+    "answer": "$B$",
+    "solution": "$7007007007007$ 每一位都是 $7\\times 1001001001001$ 对应位，所以等于 $7\\times 1001001001001$。选 $B$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:51",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-052",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 24,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 3,
+    "stem": "计算：$15+115+1115+\\cdots+111111115=$ ______。",
+    "figure": null,
+    "answer": "$123456820$",
+    "solution": "共 $8$ 个数。按数位对齐加：个位 $8$ 个 $5$ 得 $40$，写 $0$ 进 $4$；十位 $8$ 个 $1$ 加进位得 $12$，写 $2$ 进 $1$；再往上分别是 $7,6,5,4,3,2,1$ 个 $1$。结果 $123456820$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:52",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-053",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 25,
+    "knowledge_points": [
+      "num-period-sum"
+    ],
+    "difficulty": 2,
+    "stem": "计算：$1000+999-998-997+996+995-994-993+\\cdots+104+103-102-101=$ ______。",
+    "figure": null,
+    "answer": "$900$",
+    "solution": "每 $4$ 个数一组，形如 $a+(a-1)-(a-2)-(a-3)=4$。从 $1000$ 到 $101$ 共 $900$ 个数，$900\\div 4=225$ 组，$4\\times 225=900$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:53",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-054",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 25,
+    "knowledge_points": [
+      "logic-magic-square"
+    ],
+    "difficulty": 3,
+    "stem": "把下面的三阶幻方补全（每行、每列、每条对角线三个数之和相等），求 $A+B+C+D+E$。\n\n$$\\begin{array}{|c|c|c|}\\hline 19 & A & 14 \\\\ \\hline 10 & B & C \\\\ \\hline D & 18 & E \\\\ \\hline\\end{array}$$",
+    "figure": null,
+    "answer": "$74$",
+    "solution": "幻方每行每列对角线和相等。由已知可推出幻和是 $45$，填出 $A=12,B=15,C=20,D=16,E=11$，和为 $74$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:54",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-055",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 26,
+    "knowledge_points": [
+      "logic-magic-square"
+    ],
+    "difficulty": 3,
+    "stem": "在方格中填数，使每行、每列、每条对角线三个数之和都相等。已知角上的数等于对着两个数的平均数。方格如下，☆ 应填 ______。\n\n$$\\begin{array}{|c|c|c|}\\hline 3 &  &  \\\\ \\hline \\bigstar &  & 4 \\\\ \\hline 7 &  &  \\\\ \\hline\\end{array}$$",
+    "figure": null,
+    "answer": "$8$",
+    "solution": "角上的数等于对着两个数的平均数。按这个关系填完后，☆的位置是 $8$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:55",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-056",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 26,
+    "knowledge_points": [
+      "num-cryptarithm"
+    ],
+    "difficulty": 3,
+    "stem": "竖式乘法中：$\\square 7\\square 3\\times\\square=26a61$，则 $a=$ ______。",
+    "figure": "figures/xes-cuoti/xes-cuoti-01-056.png",
+    "answer": "$0$",
+    "solution": "积的个位是 $1$，被乘数个位是 $3$，所以一位乘数是 $7$。$3723\\times 7=26061$，因此 $a=0$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:56",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-057",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 26,
+    "knowledge_points": [
+      "num-cryptarithm"
+    ],
+    "difficulty": 3,
+    "stem": "竖式乘法：$\\square 4\\square 8\\square 7\\times\\square=4\\square 8\\square 71$，这次乘法的结果是 ______。",
+    "figure": "figures/xes-cuoti/xes-cuoti-01-057.png",
+    "answer": "$428571$",
+    "solution": "积个位 $1$、被乘数个位 $7$，乘数是 $3$。倒推得 $142857\\times 3=428571$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:57",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-058",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 27,
+    "knowledge_points": [
+      "num-period-sum"
+    ],
+    "difficulty": 1,
+    "stem": "数列按 $3,2,1,6,5,8$ 循环排列。前 $50$ 个数的和是 ______。",
+    "figure": null,
+    "answer": "$205$",
+    "solution": "一周期和 $25$，$50\\div 6=8$ 余 $2$，总和 $25\\times 8+3+2=205$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:58",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-059",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 27,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 2,
+    "stem": "计算：（1）$1432+4213+3124+2341=$ ______；（2）$259+925+592-841-184-418=$ ______。",
+    "figure": null,
+    "answer": "$11110$；$333$",
+    "solution": "（1）每个数位上都正好是 $1,2,3,4$ 各一次，和是 $10\\times 1111=11110$。\n（2）直接算：$1776-1443=333$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:59",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-060",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 27,
+    "knowledge_points": [
+      "num-period-sum"
+    ],
+    "difficulty": 2,
+    "stem": "计算：$1-3+5-7+9-11+\\cdots-39+41=$ ______。",
+    "figure": null,
+    "answer": "$21$",
+    "solution": "写成 $1+(-3+5)+(-7+9)+\\cdots+(-39+41)$。后面每组都是 $2$，共 $10$ 组，再加开头的 $1$，得 $21$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:60",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-061",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 28,
+    "knowledge_points": [
+      "num-digit-count"
+    ],
+    "difficulty": 2,
+    "stem": "$1,2,3,\\dots,999$ 所有这些数的各位数字之和是 ______。",
+    "figure": null,
+    "answer": "$13500$",
+    "solution": "看成 $000$ 到 $999$ 共 $1000$ 个数。每个数位上 $0\\sim 9$ 各出现 $100$ 次，三个数位数字和为 $3\\times 100\\times(0+\\cdots+9)=13500$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:61",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-062",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 28,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 2,
+    "stem": "计算：$\\dfrac{1}{2}+\\dfrac{1}{6}+\\dfrac{1}{12}+\\dfrac{1}{20}+\\dfrac{1}{30}+\\dfrac{1}{42}+\\dfrac{1}{56}+\\dfrac{1}{72}=$ ______。",
+    "figure": null,
+    "answer": "$\\dfrac{8}{9}$",
+    "solution": "每一项 $\\dfrac{1}{n(n+1)}=\\dfrac{1}{n}-\\dfrac{1}{n+1}$，从 $n=1$ 裂到 $n=8$，剩下 $1-\\dfrac{1}{9}=\\dfrac{8}{9}$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:62",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-063",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 28,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 3,
+    "stem": "计算：$1+\\dfrac{1}{1+2}+\\dfrac{1}{1+2+3}+\\cdots+\\dfrac{1}{1+2+\\cdots+99}=$ ______。",
+    "figure": null,
+    "answer": "$\\dfrac{99}{50}$",
+    "solution": "第 $n$ 项分母是 $\\dfrac{n(n+1)}{2}$，所以第 $n$ 项 $=\\dfrac{2}{n(n+1)}=2\\bigl(\\dfrac{1}{n}-\\dfrac{1}{n+1}\\bigr)$。\n整式 $=2\\bigl(1-\\dfrac{1}{100}\\bigr)=\\dfrac{99}{50}$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:63",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-064",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 29,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 2,
+    "stem": "计算：$1.2345^{2}+0.7655^{2}+2.469\\times 0.7655=$ ______。",
+    "figure": null,
+    "answer": "$4$",
+    "solution": "$2.469=2\\times 1.2345$，原式 $=(1.2345+0.7655)^{2}=2^{2}=4$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:64",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-065",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 29,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 2,
+    "stem": "巧算：$259\\times 58-198+259\\times 43-61=$ ______。",
+    "figure": null,
+    "answer": "$25900$",
+    "solution": "$=259\\times(58+43)-(198+61)=259\\times 101-259=259\\times 100=25900$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:65",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-066",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 29,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 2,
+    "stem": "若 $1\\Delta 3=1+11+111$，$2\\Delta 5=2+22+222+2222+22222$，$8\\Delta 2=8+88$，则 $5\\Delta 4=$ ______。",
+    "figure": null,
+    "answer": "$6170$",
+    "solution": "$5\\Delta 4=5+55+555+5555=6170$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:66",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-067",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 30,
+    "knowledge_points": [
+      "logic-magic-square"
+    ],
+    "difficulty": 3,
+    "stem": "将 $1\\sim 11$ 这 $11$ 个数填入辐射型数阵：中心一个圆，外面 $5$ 条直线各穿过中心，每条直线上（含中心）有 $3$ 个数，且每条直线上三个数之和都是 $18$。中心圆圈里应填 ______。",
+    "figure": "figures/xes-cuoti/xes-cuoti-01-067.png",
+    "answer": "$6$",
+    "solution": "$1$ 到 $11$ 的和是 $66$。五条直线和为 $18\\times 5=90$，比 $66$ 多 $24$，因为中心被多算了 $4$ 次，$24\\div 4=6$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:67",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-068",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 30,
+    "knowledge_points": [
+      "num-period-sum"
+    ],
+    "difficulty": 1,
+    "stem": "求 $1+2+4+8+\\cdots+4096=$ ______。",
+    "figure": null,
+    "answer": "$8191$",
+    "solution": "这是公比为 $2$ 的等比数列，和 $=4096\\times 2-1=8191$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:68",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-069",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 30,
+    "knowledge_points": [
+      "logic-calendar"
+    ],
+    "difficulty": 3,
+    "stem": "小明和爸爸生日都在五月，某年这两天都是星期日，两个日期之和正好等于五月最后一天的日期。小明生日在上旬，是五月 ______ 日。",
+    "figure": null,
+    "answer": "$5$",
+    "solution": "五月有 $31$ 天，两日期之和 $31$，相差是 $7$ 的倍数。和为奇数则差也是奇数，只能差 $7$ 或 $21$。\n差 $7$ 时小的是 $12$，不在上旬；差 $21$ 时小的是 $5$，在上旬。所以是五月 $5$ 日。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:69",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-070",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 30,
+    "knowledge_points": [
+      "num-cryptarithm"
+    ],
+    "difficulty": 4,
+    "stem": "竖式：$\\overline{湖里欢迎你}6\\times 4=6\\overline{湖里欢迎你}$。$\\overline{湖里欢迎你}=$ ______。",
+    "figure": "figures/xes-cuoti/xes-cuoti-01-070.png",
+    "answer": "$15384$",
+    "solution": "从个位倒推：个位 $6\\times 4$ 得 $24$，所以“你”$=4$；继续进位推算得湖$1$、里$5$、欢$3$、迎$8$、你$4$，即 $15384$。验算：$153846\\times 4=615384$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:70",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-071",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 31,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 3,
+    "stem": "填一个最小的自然数，使 $35\\times 7\\times 65\\times 15\\times 17\\times 15\\times\\underline{\\quad}$ 的积末尾有四个 $0$。",
+    "figure": null,
+    "answer": "$16$",
+    "solution": "末尾四个 $0$ 需要至少四个 $2$ 和四个 $5$。式子里已经有四个 $5$，但一个 $2$ 都没有，最小补上 $2^{4}=16$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:71",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-072",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 31,
+    "knowledge_points": [
+      "arith-diff-of-squares"
+    ],
+    "difficulty": 1,
+    "stem": "求：$2019^{2}-1981^{2}=$ ______。",
+    "figure": null,
+    "answer": "$152000$",
+    "solution": "平方差：$(2019+1981)(2019-1981)=4000\\times 38=152000$。\n\n（PDF 有一处印成 $15200$，少了一个 $0$；按平方差计算应为 $152000$。）",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:72",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-073",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 32,
+    "knowledge_points": [
+      "app-cow-eating"
+    ],
+    "difficulty": 4,
+    "stem": "检票前已有人排队，每分钟来的人数一定。开 $5$ 个口 $30$ 分钟消完队，开 $6$ 个口 $20$ 分钟消完队。要 $10$ 分钟消完队，需要同时开 ______ 个口。",
+    "figure": null,
+    "answer": "$9$",
+    "solution": "设每分钟来 $x$ 人，原有 $y$ 人。\n$y+30x=5\\times 30$，$y+20x=6\\times 20$，解得 $x=3$，$y=60$。\n$10$ 分钟要处理 $60+30=90$ 人，需要 $9$ 个口。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:73",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-074",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 32,
+    "knowledge_points": [
+      "app-cow-eating"
+    ],
+    "difficulty": 4,
+    "stem": "船舱进水，水还在匀速涌入。$10$ 人舀需 $3$ 小时舀完，$8$ 人舀需 $5$ 小时舀完。设 $1$ 人每小时舀 $1$ 份。（1）每小时进水 ______ 份；（2）发现时舱内已有 ______ 份水；（3）要 $2$ 小时舀完，至少 ______ 人。",
+    "figure": null,
+    "answer": "$5$；$15$；$13$",
+    "solution": "$10\\times 3=30$，$8\\times 5=40$，进水速度 $(40-30)\\div(5-3)=5$。\n原有水 $30-5\\times 3=15$。\n$2$ 小时要处理 $15+10=25$ 份，每小时至少 $12.5$ 份，人数向上取整为 $13$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:74",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-075",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 33,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 1,
+    "stem": "计算：$0.9+0.98+0.997+0.9996=$ ______。",
+    "figure": null,
+    "answer": "$3.8766$",
+    "solution": "$=4-(0.1+0.02+0.003+0.0004)=4-0.1234=3.8766$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:75",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-076",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 33,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 1,
+    "stem": "计算：$(80+8)\\times 1.25=$ ______。",
+    "figure": null,
+    "answer": "$110$",
+    "solution": "$=80\\times 1.25+8\\times 1.25=100+10=110$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:76",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-077",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 33,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 1,
+    "stem": "计算：$12.5\\times 0.4\\times 8\\times 2.5=$ ______。",
+    "figure": null,
+    "answer": "$100$",
+    "solution": "$=(12.5\\times 8)\\times(0.4\\times 2.5)=100\\times 1=100$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:77",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-078",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 34,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 1,
+    "stem": "计算：$2.56\\div 25\\div 0.4=$ ______。",
+    "figure": null,
+    "answer": "$0.256$",
+    "solution": "$=2.56\\div(25\\times 0.4)=2.56\\div 10=0.256$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:78",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-079",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 34,
+    "knowledge_points": [
+      "pigeon-worst-case"
+    ],
+    "difficulty": 3,
+    "stem": "$320$ 本书分给全班同学，无论怎么分，总有一名同学至少分到 $9$ 本。这个班最多有 ______ 人。",
+    "figure": null,
+    "answer": "$39$",
+    "solution": "若每人至多 $8$ 本，$40$ 人刚好分完 $320$ 本，就不能保证有人拿到 $9$ 本。所以最多 $39$ 人。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:79",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-080",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 34,
+    "knowledge_points": [
+      "pigeon-remainder-pairing"
+    ],
+    "difficulty": 2,
+    "stem": "从 $\\{2,4,6,\\dots,28\\}$ 中至少取 ______ 个数，才能保证其中有两个数之和为 $30$。",
+    "figure": null,
+    "answer": "$8$",
+    "solution": "组成和为 $30$ 的对：$(2,28),(4,26),\\dots,(14,16)$ 共 $7$ 对。最倒霉每对只取 $1$ 个，取到第 $8$ 个就必然配成一对。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:80",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-081",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 34,
+    "knowledge_points": [
+      "pigeon-worst-case"
+    ],
+    "difficulty": 3,
+    "stem": "一副象棋黑红各 $16$ 子。从盒中摸子，至少摸 ______ 枚才能保证有 $3$ 枚相同的棋子（如 $3$ 个车或 $3$ 个炮）。",
+    "figure": null,
+    "answer": "$17$",
+    "solution": "将帅各 $1$；其余每种（车马炮士相/象兵）都至少有 $2$ 枚。最倒霉：先摸走 $2$ 枚将帅，再每种其他棋子摸 $2$ 枚共 $14$ 枚，一共 $16$ 枚还没有三种相同；再摸 $1$ 枚就保证有三种相同，共 $17$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:81",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-082",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 35,
+    "knowledge_points": [
+      "pigeon-worst-case"
+    ],
+    "difficulty": 3,
+    "stem": "不透明袋中有 $4$ 种颜色的球各 $10$ 个。一次至少取 ______ 个，才能保证每种颜色都至少有 $5$ 个。",
+    "figure": null,
+    "answer": "$35$",
+    "solution": "最倒霉：先取走三种颜色全部 $30$ 个，再取第四种 $4$ 个，还没到每种都有 $5$ 个；再取 $1$ 个就满足，共 $35$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:82",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-083",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 35,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 2,
+    "stem": "$130$ 最多可以写成 ______ 个互不相同的正整数之和。",
+    "figure": null,
+    "answer": "$15$",
+    "solution": "从 $1$ 起连续加：$1$ 到 $15$ 的和是 $120$，还差 $10$，可以把 $10$ 加到最大的数上，仍是 $15$ 个互不相同的数。加到 $16$ 会超过 $130$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:83",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  },
+  {
+    "id": "xes-cuoti-01-084",
+    "book": "xes-cuoti",
+    "chapter": "01",
+    "chapter_title": "错题本",
+    "lesson": "错题本",
+    "type": "练习",
+    "page": 35,
+    "knowledge_points": [
+      "num-smart-calc"
+    ],
+    "difficulty": 3,
+    "stem": "五人总分 $423$，每人整数且互不相同。最低分最高能到 ______ 分；最高分最低能到 ______ 分。",
+    "figure": null,
+    "answer": "$82$；$87$",
+    "solution": "五人分数尽量靠近：$82,83,85,86,87$ 之和正好 $423$。所以最低分最高是 $82$，同时这个排法里最高分最低是 $87$。",
+    "jojo": {
+      "answer": "",
+      "status": "wrong",
+      "note": "来自《黄亦琛·四年级科学思维学而思错题本20261215（答案版）》PDF。截图/PDF未显示 Jojo 当时写下的答案；该错题本收录为错题，因此记为 wrong。"
+    },
+    "tags": [
+      "原题号:84",
+      "学而思错题本20261215",
+      "错题",
+      "PDF导入"
+    ]
+  }
+]
