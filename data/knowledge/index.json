@@ -203,5 +203,10 @@
     "id": "app-tree-planting-reverse",
     "title": "直线形植树问题反求",
     "category": "应用题"
+  },
+  {
+    "id": "app-unit-total",
+    "title": "归一归总综合问题",
+    "category": "应用题"
   }
 ]
